@@ -1,4 +1,4 @@
-import { createMotion } from './motion.js';
+import { createMotion } from './motion.js?v=18';
 
 (function () {
   'use strict';
