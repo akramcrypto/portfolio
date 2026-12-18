@@ -25,6 +25,14 @@ function apply(lang) {
     el.innerHTML = val;
   });
 
+  // The nav is shared chrome: it has no per-page data attributes, so it
+  // carries its own three labels here and follows the same switch.
+  var NAV = { en: ['Work', 'About', 'Contact'], fr: ['Travaux', 'À propos', 'Contact'], ar: ['الأعمال', 'نبذة', 'تواصل'] };
+  var links = document.querySelectorAll('.nav__links a');
+  if (links.length === 3) {
+    for (var i = 0; i < 3; i++) links[i].textContent = NAV[lang][i];
+  }
+
   document.querySelectorAll('[data-case-lang]').forEach(function (b) {
     b.setAttribute('aria-pressed', String(b.getAttribute('data-case-lang') === lang));
   });
