@@ -1,0 +1,21 @@
+name: cleanup
+on:
+  push:
+    paths:
+      - .github/workflows/cleanup.yml
+permissions:
+  contents: write
+jobs:
+  clean:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Remove duplicate case pages
+        run: |
+          git config user.name "cleanup"
+          git config user.email "cleanup@users.noreply.github.com"
+          find work -name "*(2).html" -delete
+          find work -name "*(3).html" -delete
+          git add -A
+          git commit -m "Remove 89 duplicate case pages" || exit 0
+          git push
