@@ -427,7 +427,7 @@ input,textarea{font:inherit}
 }
 
 /* ── motion ────────────────────────────────────────────── */
-.js [data-reveal]{opacity:0;transform:translateY(14px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
+.js [data-reveal]{opacity:0;transform:translateY(16px);transition:opacity .7s var(--ease) var(--d,0ms),transform .8s var(--ease) var(--d,0ms)}
 .js [data-reveal].is-in{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
@@ -456,3 +456,68 @@ input,textarea{font:inherit}
 [dir="rtl"] .lightbox__count{letter-spacing:.04em;direction:ltr;unicode-bidi:isolate}
 [dir="rtl"] .lightbox__nav button{transform:scaleX(-1)}
 [dir="rtl"] .foot__top span{display:inline-block}
+
+/* ── motion layer ─────────────────────────────────────── */
+#work,#about,#contact,#top{scroll-margin-top:74px}
+
+html.motion .hero__visual{
+  transform:translate3d(calc(var(--px,0) * 7px),calc(var(--py,0) * 7px),0);
+  transition:transform .55s var(--ease);
+}
+html.motion .shot{transform:translate3d(0,var(--hero-y,0px),0);will-change:transform}
+html.motion .hero__visual::before{animation:heroDrift 24s ease-in-out infinite}
+@keyframes heroDrift{
+  0%,100%{transform:translate3d(0,0,0) scale(1);opacity:.85}
+  50%{transform:translate3d(0,-16px,0) scale(1.07);opacity:1}
+}
+
+html.motion .card{
+  opacity:0;
+  transform:translate3d(0,22px,0) scale(.992);
+  transition:opacity .55s var(--ease) var(--d,0ms),transform .68s var(--ease) var(--d,0ms),
+             border-color .35s var(--ease),background .35s var(--ease);
+}
+html.motion .card.is-in{
+  opacity:1;
+  transform:translate3d(0,var(--ty,0px),0) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg)) scale(1);
+}
+html.motion .card:hover{
+  transform:translate3d(0,var(--ty,-2px),0) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg)) scale(1);
+}
+html.motion .card.is-tilt{transition:opacity .2s linear,transform .14s linear;transition-delay:0ms}
+html.motion .card__media{transform:translateZ(0)}
+html.motion .card__media::after{
+  content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:0;
+  background:radial-gradient(260px circle at var(--mx,50%) var(--my,50%),rgba(0,229,242,.15),rgba(0,229,242,0) 62%);
+  transition:opacity .45s var(--ease);
+}
+html.motion .card:hover .card__media::after{opacity:1}
+html.motion .card__save{z-index:2}
+
+html.motion .chip{
+  transition:color .25s var(--ease),border-color .25s var(--ease),background .3s var(--ease),transform .3s var(--ease);
+}
+html.motion .chip:hover{transform:translateY(-1px)}
+html.motion .chip[aria-pressed="true"]{box-shadow:0 0 0 1px rgba(0,229,242,.22),0 8px 26px -12px rgba(0,229,242,.6)}
+
+html.motion .lightbox{opacity:0;transition:opacity .3s var(--ease)}
+html.motion .lightbox.is-open{opacity:1}
+html.motion .lightbox__fig{
+  transform:translate3d(0,16px,0) scale(.985);opacity:.001;
+  transition:transform .5s var(--ease),opacity .38s var(--ease);
+}
+html.motion .lightbox.is-open .lightbox__fig{transform:none;opacity:1}
+html.motion .lightbox__fig img{transition:opacity .22s var(--ease)}
+html.motion .lightbox__bar,
+html.motion .lightbox__nav{
+  transform:translate3d(0,-6px,0);opacity:0;
+  transition:opacity .4s var(--ease) .06s,transform .5s var(--ease) .06s;
+}
+html.motion .lightbox.is-open .lightbox__bar,
+html.motion .lightbox.is-open .lightbox__nav{transform:none;opacity:1}
+
+@media(prefers-reduced-motion:reduce){
+  html.motion .hero__visual::before{animation:none}
+  html.motion .card,html.motion .card.is-in{opacity:1;transform:none}
+  html.motion .lightbox,html.motion .lightbox__fig,html.motion .lightbox__bar,html.motion .lightbox__nav{opacity:1;transform:none}
+}
