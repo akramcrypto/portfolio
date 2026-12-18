@@ -571,6 +571,7 @@ html.motion .strip__list.is-marquee:hover{animation-play-state:paused}
     mask-image:linear-gradient(to left,#000 84%,rgba(0,0,0,0));
   }
   html.motion .strip__list.is-marquee{animation:none}
+  .strip__list li{flex:none;white-space:nowrap}
   .strip__list::-webkit-scrollbar{display:none;height:0}
 }
 
