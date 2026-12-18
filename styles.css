@@ -109,7 +109,7 @@
   --fs-2xl:clamp(1.6rem,1.3rem + 1.5vw,2.5rem);
   --fs-3xl:clamp(1.95rem,1.5rem + 2.4vw,3.4rem);
   --fs-4xl:clamp(2.5rem,1.9rem + 3.4vw,4.6rem);
-  --fs-5xl:clamp(2.6rem,1.8rem + 5.4vw,6.2rem);
+  --fs-5xl:clamp(2.45rem,1.6rem + 4.85vw,5.2rem);
 
   /* leading and tracking */
   --lh-display:.94;
@@ -283,7 +283,7 @@ input,textarea{font:inherit}
   font-size:var(--fs-5xl);
   line-height:var(--lh-display);letter-spacing:var(--tr-display);font-weight:600;
 }
-.hero__l1{display:block;font-weight:400;color:var(--text-secondary)}
+.hero__l1{display:block;font-weight:400;color:var(--text-primary);opacity:.86}
 .hero__l2{display:block;font-weight:700;margin-block-start:.04em}
 .hl{color:var(--accent)}
 .hero__lede{
@@ -381,6 +381,7 @@ input,textarea{font:inherit}
   padding:0;width:16px;height:16px;
 }
 .search__clear .ic{width:14px;height:14px}
+.search__clear[hidden]{display:none}
 .search__clear:hover{color:var(--accent)}
 
 .result{margin:0 0 clamp(14px,2vw,20px);font-family:var(--mono);font-size:var(--fs-2xs);letter-spacing:var(--tr-mono);text-transform:uppercase;color:var(--text-faint)}
