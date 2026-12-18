@@ -12,7 +12,8 @@
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="preload" href="../assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../assets/fonts/instrument-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../styles.css?v=24">
+<link rel="stylesheet" href="../styles.css?v=25">
+<script type="module" src="../case.js?v=1"></script>
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Akram LM">
 <meta property="og:url" content="https://akramcrypto.github.io/portfolio/work/rog.html">
@@ -27,7 +28,7 @@
 <meta name="twitter:description" content="ASUS ROG Strix G16 ad with a red-lit laptop.">
 <meta name="twitter:image" content="https://akramcrypto.github.io/portfolio/og/rog.jpg">
 </head>
-<body>
+<body id="top">
 <svg class="sprite" aria-hidden="true" focusable="false" width="0" height="0"><defs>
 <symbol id="i-arrow-left" viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></symbol>
 <symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
@@ -41,34 +42,41 @@
     <a href="../index.html#about">About</a>
     <a href="../index.html#contact">Contact</a>
   </nav>
-  <div class="nav__tools"><a class="btn btn--ghost btn--sm" href="../index.html#work">Back to the grid</a></div>
+  <div class="nav__tools">
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" data-case-lang="en" aria-pressed="true">EN</button>
+      <button type="button" data-case-lang="fr" aria-pressed="false">FR</button>
+      <button type="button" data-case-lang="ar" aria-pressed="false">ع</button>
+    </div>
+    <a class="btn btn--ghost btn--sm nav__cta" href="../index.html#work"><span data-i18n="back" data-fr="Retour à la grille" data-ar="عودة إلى الشبكة">Back to the grid</span></a>
+  </div>
 </header>
 <main class="case">
-  <p class="case__eyebrow micro">Product ads &middot; 09 / 45</p>
+  <p class="case__eyebrow micro"><span data-i18n="catname" data-fr="Publicités produit" data-ar="إعلانات المنتجات">Product ads</span> &middot; 09 / 45</p>
   <h1 class="case__h1">ROG Strix G16</h1>
   <dl class="case__meta">
-    <div><dt class="micro">Year</dt><dd>2026</dd></div>
-    <div><dt class="micro">Category</dt><dd>Product ads</dd></div>
-    <div><dt class="micro">Tools</dt><dd>AI renders, Photoshop, Illustrator</dd></div>
+    <div><dt class="micro" data-i18n="year" data-fr="Année" data-ar="السنة">Year</dt><dd>2026</dd></div>
+    <div><dt class="micro" data-i18n="cat" data-fr="Catégorie" data-ar="الفئة">Category</dt><dd data-i18n="catname" data-fr="Publicités produit" data-ar="إعلانات المنتجات">Product ads</dd></div>
+    <div><dt class="micro" data-i18n="tools" data-fr="Outils" data-ar="الأدوات">Tools</dt><dd>AI renders, Photoshop, Illustrator</dd></div>
   </dl>
   <figure class="case__fig">
-    <img src="../assets/work/rog.webp" width="820" height="1093" alt="ASUS ROG Strix G16 ad with a red-lit laptop." loading="eager" fetchpriority="high" decoding="async">
+    <img src="../assets/work/rog.webp" width="820" height="1093" alt="ASUS ROG Strix G16 ad with a red-lit laptop." data-alt-fr="Annonce ASUS ROG Strix G16, portable éclairé en rouge." data-alt-ar="إعلان ASUS ROG ستركس G16 بحاسوب مضاء بالأحمر." loading="eager" fetchpriority="high" decoding="async">
   </figure>
   <div class="case__body">
-    <section><h2 class="micro">The brief</h2><p>A launch ad for product ad: the product lit, the headline bilingual, the feature set legible in one glance.</p></section>
-    <section><h2 class="micro">What was delivered</h2><p>4:5 feed ad, 1:1 crop, bilingual headline set</p></section>
-    <section><h2 class="micro">Note</h2><p>ASUS ROG Strix G16 ad with a red-lit laptop.</p></section>
+    <section><h2 class="micro" data-i18n="brief" data-fr="Le brief" data-ar="الطلب">The brief</h2><p data-i18n="brief" data-fr="Une annonce de lancement pour product ad : le produit éclairé, le titre en deux langues, les caractéristiques lisibles d&#x27;un coup d&#x27;œil." data-ar="إعلان إطلاق لـproduct ad: المنتج مضاء، والعنوان بلغتين، والمواصفات تُقرأ بنظرة واحدة.">A launch ad for product ad: the product lit, the headline bilingual, the feature set legible in one glance.</p></section>
+    <section><h2 class="micro" data-i18n="deliv" data-fr="Ce qui a été livré" data-ar="ما تم تسليمه">What was delivered</h2><p data-i18n="deliv" data-fr="Visuel 4:5, recadrage 1:1, titre bilingue composé" data-ar="صورة 4:5، قصّة 1:1، وعنوان بلغتين">4:5 feed ad, 1:1 crop, bilingual headline set</p></section>
+    <section><h2 class="micro" data-i18n="note" data-fr="Note" data-ar="ملاحظة">Note</h2><p data-i18n="note" data-fr="Annonce ASUS ROG Strix G16, portable éclairé en rouge." data-ar="إعلان ASUS ROG ستركس G16 بحاسوب مضاء بالأحمر.">ASUS ROG Strix G16 ad with a red-lit laptop.</p></section>
   </div>
   <nav class="case__nav" aria-label="More work">
-    <a class="case__step" href="mistakes.html" rel="prev"><span class="micro">Previous</span><span class="case__step-n">Design mistakes</span><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-arrow-left"/></svg></a>
-    <a class="case__step case__step--next" href="ps5.html" rel="next"><span class="micro">Next</span><span class="case__step-n">PlayStation 5 Pro</span><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-arrow-right"/></svg></a>
+    <a class="case__step" href="mistakes.html" rel="prev"><span class="micro" data-i18n="prev" data-fr="Précédent" data-ar="السابق">Previous</span><span class="case__step-n">Design mistakes</span><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-arrow-left"/></svg></a>
+    <a class="case__step case__step--next" href="ps5.html" rel="next"><span class="micro" data-i18n="next" data-fr="Suivant" data-ar="التالي">Next</span><span class="case__step-n">PlayStation 5 Pro</span><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-arrow-right"/></svg></a>
   </nav>
-  <p class="case__back"><a class="btn btn--ghost btn--sm" href="../index.html#work"><svg class="ic ic--xs" aria-hidden="true" focusable="false"><use href="#i-arrow-left"/></svg>Back to the grid</a></p>
+  <p class="case__back"><a class="btn btn--ghost btn--sm" href="../index.html#work"><svg class="ic ic--xs" aria-hidden="true" focusable="false"><use href="#i-arrow-left"/></svg><span data-i18n="back" data-fr="Retour à la grille" data-ar="عودة إلى الشبكة">Back to the grid</span></a></p>
 </main>
 <footer class="foot">
   <span class="micro">&copy; 2026 Akram LM</span>
   <span class="micro foot__mid">Set in Bricolage Grotesque, Instrument Sans and Noto Sans Arabic</span>
-  <a class="micro foot__top" href="../index.html#top"><span>Back to top</span><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-arrow-up"/></svg></a>
+  <a class="micro foot__top" href="#top"><span data-i18n="top" data-fr="Haut de page" data-ar="إلى الأعلى">Back to top</span><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-arrow-up"/></svg></a>
 </footer>
 </body>
 </html>
