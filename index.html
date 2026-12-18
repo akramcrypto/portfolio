@@ -1,217 +1,382 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Akram | AI content creator &amp; visual designer</title>
-<meta name="description" content="Akram (@_ak4lm) is an AI content creator and visual designer working in product ads, campaign visuals and interface design. Agadir, Morocco.">
+<meta name="description" content="Akram (@_ak4lm) is an AI content creator and visual designer in Agadir, Morocco. Product ads, campaign visuals, carousels and interface work.">
 <meta name="theme-color" content="#070809">
+<link rel="canonical" href="https://akramcrypto.github.io/portfolio/">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="preload" href="assets/fonts/instrument-serif-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/inter-tight-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/instrument-serif-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/noto-sans-arabic.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="styles.css">
 <meta property="og:type" content="website">
+<meta property="og:site_name" content="Akram LM">
+<meta property="og:url" content="https://akramcrypto.github.io/portfolio/">
 <meta property="og:title" content="Akram | AI content creator &amp; visual designer">
-<meta property="og:description" content="Product ads, campaign visuals and interface work. Agadir, Morocco.">
-<meta property="og:image" content="og.jpg">
+<meta property="og:description" content="Product ads, campaign visuals and interface work. Directed, typeset and lit by hand, finished in one accent colour.">
+<meta property="og:image" content="https://akramcrypto.github.io/portfolio/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="en">
+<meta property="og:locale:alternate" content="fr">
+<meta property="og:locale:alternate" content="ar">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Akram | AI content creator &amp; visual designer">
+<meta name="twitter:description" content="Product ads, campaign visuals and interface work. Agadir, Morocco.">
+<meta name="twitter:image" content="https://akramcrypto.github.io/portfolio/og.jpg">
 </head>
 <body>
 
-<header class="nav">
+<header class="nav" id="nav">
   <a class="brand" href="#top">AKRAM LM<span class="brand__dot">.</span></a>
   <nav class="nav__links" aria-label="Sections">
-    <a href="#work">Work</a>
-    <a href="#about">About</a>
-    <a href="#contact">Contact</a>
+    <a href="#work" data-i18n="nav.work">Work</a>
+    <a href="#about" data-i18n="nav.about">About</a>
+    <a href="#contact" data-i18n="nav.contact">Contact</a>
   </nav>
-  <a class="btn btn--ghost btn--sm nav__cta" href="#contact">Get in touch</a>
+  <div class="nav__tools">
+    <div class="lang" role="group" aria-label="Language" data-i18n-aria="nav.lang">
+      <button type="button" data-lang="en" aria-pressed="true">EN</button>
+      <button type="button" data-lang="fr" aria-pressed="false">FR</button>
+      <button type="button" data-lang="ar" aria-pressed="false">ع</button>
+    </div>
+    <button class="saved-btn" type="button" id="saved-toggle" aria-pressed="false" data-i18n-aria="nav.saved">
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.5 3.5h11a1 1 0 0 1 1 1v16l-6.5-4.2L5.5 20.5v-16a1 1 0 0 1 1-1Z"/></svg>
+      <span id="saved-count">0</span>
+    </button>
+    <a class="btn btn--ghost btn--sm nav__cta" href="#contact" data-i18n="nav.cta">Get in touch</a>
+  </div>
 </header>
 
 <main id="top">
 
   <section class="hero">
     <div class="hero__copy">
-      <span class="pill"><span class="dot"></span>AI content creator</span>
+      <span class="pill"><span class="dot"></span><span data-i18n="hero.pill">AI content creator</span></span>
       <h1 class="hero__h1">
-        <span class="hero__l1">Ads that look</span>
-        <span class="hero__l2"><span class="hl">shot,</span> not prompted.</span>
+        <span class="hero__l1" data-i18n="hero.h1a">Ads that look</span>
+        <span class="hero__l2"><span class="hl" data-i18n="hero.h1b">shot,</span> <span data-i18n="hero.h1c">not prompted.</span></span>
       </h1>
-      <p class="hero__lede">Product ads, campaign visuals, carousels and interface work. Each piece is directed, typeset and lit by hand, then finished in one accent colour.</p>
+      <p class="hero__lede" data-i18n="hero.lede">Product ads, campaign visuals, carousels and interface work. Each piece is directed, typeset and lit by hand, then finished in one accent colour.</p>
       <div class="hero__actions">
-        <a class="btn btn--primary" href="#work">See the work<span aria-hidden="true">↓</span></a>
-        <a class="btn btn--ghost" href="https://instagram.com/_ak4lm" target="_blank" rel="noopener">DM on Instagram</a>
+        <a class="btn btn--primary" href="#work"><span data-i18n="hero.cta1">See the work</span><span class="btn__ar" aria-hidden="true">↓</span></a>
+        <a class="btn btn--ghost" href="https://instagram.com/_ak4lm" target="_blank" rel="noopener" data-i18n="hero.cta2">DM on Instagram</a>
       </div>
       <dl class="stats">
-        <div class="stat"><dt class="micro">Pieces</dt><dd>12</dd></div>
-        <div class="stat"><dt class="micro">Brands</dt><dd>07</dd></div>
-        <div class="stat"><dt class="micro">Categories</dt><dd>04</dd></div>
+        <div class="stat"><dt class="micro" data-i18n="stats.pieces">Pieces</dt><dd>12</dd></div>
+        <div class="stat"><dt class="micro" data-i18n="stats.brands">Brands</dt><dd>07</dd></div>
+        <div class="stat"><dt class="micro" data-i18n="stats.cats">Categories</dt><dd>04</dd></div>
       </dl>
     </div>
-
     <div class="hero__visual">
       <figure class="shot">
         <img src="assets/work/sony.webp" width="820" height="1458" alt="Sony WH-XM6 launch ad: bilingual headline, four feature chips and a cyan-rimmed headphone render.">
         <figcaption class="shot__cap">
-          <span class="micro">Latest</span>
+          <span class="micro" data-i18n="hero.latest">Latest</span>
           <span class="shot__name">Sony WH-XM6</span>
-          <span class="micro micro--dim">Launch campaign</span>
+          <span class="micro micro--dim" data-i18n="hero.launch">Launch campaign</span>
         </figcaption>
       </figure>
     </div>
   </section>
 
   <section class="strip" aria-label="Brands in this set">
-    <span class="micro strip__label">Brands in this set</span>
+    <span class="micro strip__label" data-i18n="strip.label">Brands in this set</span>
     <ul class="strip__list">
-      <li>Sony</li>
-      <li>Apple</li>
-      <li>Google</li>
-      <li>Bose</li>
-      <li>PlayStation</li>
-      <li>Nintendo</li>
-      <li>ASUS ROG</li>
+      <li>Sony</li><li>Apple</li><li>Google</li><li>Bose</li><li>PlayStation</li><li>Nintendo</li><li>ASUS ROG</li>
     </ul>
   </section>
 
   <section class="work" id="work">
-    <header class="sec">
-      <span class="pill"><span class="dot"></span>Selected work</span>
-      <h2 class="sec__h2">Product ads and campaign visuals</h2>
-      <p class="sec__note">AI-directed renders, typeset and lit into finished ads. Bilingual headlines, one accent colour, no decoration.</p>
+    <header class="sec" data-reveal>
+      <span class="pill"><span class="dot"></span><span data-i18n="work.pill">Selected work</span></span>
+      <h2 class="sec__h2" data-i18n="work.h2">Product ads and campaign visuals</h2>
+      <p class="sec__note" data-i18n="work.note">AI-directed renders, typeset and lit into finished ads. Bilingual headlines, one accent colour, no decoration.</p>
     </header>
 
-    <div class="grid">
-
-      <figure class="card card--916">
-        <button class="card__btn" type="button" data-full="assets/work/sony.webp" data-name="Sony WH-XM6" data-tag="Launch · Product ad">
-          <span class="card__media"><img src="assets/work/sony.webp" width="820" height="1458" alt="Sony WH-XM6 launch ad" loading="lazy" decoding="async"></span>
-        </button>
-        <figcaption class="card__cap"><span class="card__idx">01</span><span class="card__name">Sony WH-XM6</span><span class="card__tag">Launch · Product ad</span></figcaption>
-      </figure>
-
-      <figure class="card card--916">
-        <button class="card__btn" type="button" data-full="assets/work/iphone.webp" data-name="iPhone 17 Pro" data-tag="Product ad">
-          <span class="card__media"><img src="assets/work/iphone.webp" width="820" height="1458" alt="iPhone 17 Pro ad with a violet light ring and feature list" loading="lazy" decoding="async"></span>
-        </button>
-        <figcaption class="card__cap"><span class="card__idx">02</span><span class="card__name">iPhone 17 Pro</span><span class="card__tag">Product ad</span></figcaption>
-      </figure>
-
-      <figure class="card card--916">
-        <button class="card__btn" type="button" data-full="assets/work/watch.webp" data-name="Apple Watch Ultra 2" data-tag="Product ad">
-          <span class="card__media"><img src="assets/work/watch.webp" width="820" height="1458" alt="Apple Watch Ultra 2 ad on a titanium case with orange accent" loading="lazy" decoding="async"></span>
-        </button>
-        <figcaption class="card__cap"><span class="card__idx">03</span><span class="card__name">Apple Watch Ultra 2</span><span class="card__tag">Product ad</span></figcaption>
-      </figure>
-
-      <figure class="card card--916">
-        <button class="card__btn" type="button" data-full="assets/work/pixel.webp" data-name="Pixel 9 Pro" data-tag="Product ad">
-          <span class="card__media"><img src="assets/work/pixel.webp" width="820" height="1458" alt="Google Pixel 9 Pro ad with warm light and Arabic headline" loading="lazy" decoding="async"></span>
-        </button>
-        <figcaption class="card__cap"><span class="card__idx">04</span><span class="card__name">Pixel 9 Pro</span><span class="card__tag">Product ad</span></figcaption>
-      </figure>
-
-      <figure class="card card--916">
-        <button class="card__btn" type="button" data-full="assets/work/bose.webp" data-name="Bose QuietComfort Ultra" data-tag="Product ad">
-          <span class="card__media"><img src="assets/work/bose.webp" width="820" height="1458" alt="Bose QuietComfort Ultra ad" loading="lazy" decoding="async"></span>
-        </button>
-        <figcaption class="card__cap"><span class="card__idx">05</span><span class="card__name">Bose QC Ultra</span><span class="card__tag">Product ad</span></figcaption>
-      </figure>
-
-      <figure class="card card--916">
-        <button class="card__btn" type="button" data-full="assets/work/airpods.webp" data-name="AirPods Max" data-tag="Product ad">
-          <span class="card__media"><img src="assets/work/airpods.webp" width="820" height="1458" alt="AirPods Max ad" loading="lazy" decoding="async"></span>
-        </button>
-        <figcaption class="card__cap"><span class="card__idx">06</span><span class="card__name">AirPods Max</span><span class="card__tag">Product ad</span></figcaption>
-      </figure>
-
-      <figure class="card card--45">
-        <button class="card__btn" type="button" data-full="assets/work/gaming.webp" data-name="Gaming Series 2026" data-tag="Series · Campaign">
-          <span class="card__media"><img src="assets/work/gaming.webp" width="900" height="1125" alt="Gaming Series 2026 campaign poster, header reads AKRAM and AI content creator" loading="lazy" decoding="async"></span>
-        </button>
-        <figcaption class="card__cap"><span class="card__idx">07</span><span class="card__name">Gaming Series 2026</span><span class="card__tag">Series · Campaign</span></figcaption>
-      </figure>
-
-      <figure class="card card--45">
-        <button class="card__btn" type="button" data-full="assets/work/mistakes.webp" data-name="Design mistakes" data-tag="Carousel · Teaching">
-          <span class="card__media"><img src="assets/work/mistakes.webp" width="900" height="1125" alt="Design mistakes carousel slide with Arabic headline" loading="lazy" decoding="async"></span>
-        </button>
-        <figcaption class="card__cap"><span class="card__idx">08</span><span class="card__name">Design mistakes</span><span class="card__tag">Carousel · Teaching</span></figcaption>
-      </figure>
-
-      <figure class="card card--45">
-        <button class="card__btn" type="button" data-full="assets/work/rog.webp" data-name="ROG Strix G16" data-tag="Product ad">
-          <span class="card__media"><img src="assets/work/rog.webp" width="820" height="1093" alt="ASUS ROG Strix G16 ad" loading="lazy" decoding="async"></span>
-        </button>
-        <figcaption class="card__cap"><span class="card__idx">09</span><span class="card__name">ROG Strix G16</span><span class="card__tag">Product ad</span></figcaption>
-      </figure>
-
-      <figure class="card card--11">
-        <button class="card__btn" type="button" data-full="assets/work/ps5.webp" data-name="PlayStation 5 Pro" data-tag="Product ad">
-          <span class="card__media"><img src="assets/work/ps5.webp" width="1000" height="1000" alt="PlayStation 5 Pro ad" loading="lazy" decoding="async"></span>
-        </button>
-        <figcaption class="card__cap"><span class="card__idx">10</span><span class="card__name">PlayStation 5 Pro</span><span class="card__tag">Product ad</span></figcaption>
-      </figure>
-
-      <figure class="card card--11">
-        <button class="card__btn" type="button" data-full="assets/work/switch.webp" data-name="Nintendo Switch 2" data-tag="Product ad">
-          <span class="card__media"><img src="assets/work/switch.webp" width="1000" height="1000" alt="Nintendo Switch 2 ad" loading="lazy" decoding="async"></span>
-        </button>
-        <figcaption class="card__cap"><span class="card__idx">11</span><span class="card__name">Switch 2</span><span class="card__tag">Product ad</span></figcaption>
-      </figure>
-
-      <figure class="card card--11">
-        <button class="card__btn" type="button" data-full="assets/work/dog.webp" data-name="Character study" data-tag="3D · Composite">
-          <span class="card__media"><img src="assets/work/dog.webp" width="900" height="900" alt="Character study of a dog in a leather jacket" loading="lazy" decoding="async"></span>
-        </button>
-        <figcaption class="card__cap"><span class="card__idx">12</span><span class="card__name">Character study</span><span class="card__tag">3D · Composite</span></figcaption>
-      </figure>
-
+    <div class="toolbar" data-reveal>
+      <div class="chips" role="group" aria-label="Filter work" data-i18n-aria="work.filterAria">
+        <button class="chip" type="button" data-filter="all" data-i18n="cat.all" aria-pressed="true">All<span class="chip__n" data-count-for="all"></span></button>
+        <button class="chip" type="button" data-filter="product-ads" data-i18n="cat.product-ads" aria-pressed="false">Product ads<span class="chip__n" data-count-for="product-ads"></span></button>
+        <button class="chip" type="button" data-filter="campaigns" data-i18n="cat.campaigns" aria-pressed="false">Campaigns<span class="chip__n" data-count-for="campaigns"></span></button>
+        <button class="chip" type="button" data-filter="carousels" data-i18n="cat.carousels" aria-pressed="false">Carousels<span class="chip__n" data-count-for="carousels"></span></button>
+        <button class="chip" type="button" data-filter="typography" data-i18n="cat.typography" aria-pressed="false">Typography<span class="chip__n" data-count-for="typography"></span></button>
+        <button class="chip" type="button" data-filter="3d" data-i18n="cat.3d" aria-pressed="false">3D & composite<span class="chip__n" data-count-for="3d"></span></button>
+        <button class="chip" type="button" data-filter="saved" data-i18n="cat.saved" aria-pressed="false">Saved<span class="chip__n" data-count-for="saved"></span></button>
+      </div>
+      <div class="search">
+        <svg class="search__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
+        <input id="q" type="search" data-i18n-placeholder="work.search" placeholder="Search the work" autocomplete="off" aria-label="Search the work" data-i18n-aria="work.search">
+        <button class="search__clear" id="q-clear" type="button" aria-label="Clear search" data-i18n-aria="work.clear" hidden>×</button>
+      </div>
     </div>
 
-    <a class="band" href="https://instagram.com/_ak4lm" target="_blank" rel="noopener">
-      <span class="band__t">More pieces, posted as they are finished</span>
+    <p class="result" id="result" aria-live="polite">12 pieces</p>
+
+    <div class="grid" id="grid">
+      <figure class="card card--tall" data-id="sony" data-cat="product-ads" data-featured="1" data-search="sony wh-xm6 launch · product ad sony wh-xm6 lancement · pub produit سوني wh-xm6 إطلاق · إعلان منتج product-ads">
+        <div class="card__media">
+          <img src="assets/work/sony.webp" width="820" height="1458" alt="Sony WH-XM6 launch ad: bilingual headline, four feature chips and a cyan-rimmed headphone render."
+               data-alt-en="Sony WH-XM6 launch ad: bilingual headline, four feature chips and a cyan-rimmed headphone render." data-alt-fr="Annonce Sony WH-XM6 : titre bilingue, quatre fiches techniques et un casque cerclé de cyan." data-alt-ar="إعلان سوني WH-XM6: عنوان بلغتين، أربع بطاقات مواصفات، وسماعة بإطار سماوي."
+               loading="eager" decoding="async">
+          <button class="card__save" type="button" aria-pressed="false" data-i18n-aria="card.save">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.5 3.5h11a1 1 0 0 1 1 1v16l-6.5-4.2L5.5 20.5v-16a1 1 0 0 1 1-1Z"/></svg>
+          </button>
+          <span class="card__badge" data-i18n="work.featured" hidden>Featured</span>
+        </div>
+        <button class="card__open" type="button" aria-label="Sony WH-XM6">
+          <span class="card__idx">01</span>
+          <span class="card__name" data-name-en="Sony WH-XM6" data-name-fr="Sony WH-XM6" data-name-ar="سوني WH-XM6">Sony WH-XM6</span>
+          <span class="card__tag" data-tag-en="Launch · Product ad" data-tag-fr="Lancement · Pub produit" data-tag-ar="إطلاق · إعلان منتج">Launch · Product ad</span>
+        </button>
+      </figure>
+      <figure class="card card--tall" data-id="iphone" data-cat="product-ads" data-featured="1" data-search="iphone 17 pro product ad iphone 17 pro pub produit آيفون 17 برو إعلان منتج product-ads">
+        <div class="card__media">
+          <img src="assets/work/iphone.webp" width="820" height="1458" alt="iPhone 17 Pro ad with a violet light ring and a feature list."
+               data-alt-en="iPhone 17 Pro ad with a violet light ring and a feature list." data-alt-fr="Annonce iPhone 17 Pro avec anneau de lumière violet et liste de caractéristiques." data-alt-ar="إعلان آيفون 17 برو بحلقة ضوء بنفسجية وقائمة مواصفات."
+               loading="eager" decoding="async">
+          <button class="card__save" type="button" aria-pressed="false" data-i18n-aria="card.save">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.5 3.5h11a1 1 0 0 1 1 1v16l-6.5-4.2L5.5 20.5v-16a1 1 0 0 1 1-1Z"/></svg>
+          </button>
+          <span class="card__badge" data-i18n="work.featured" hidden>Featured</span>
+        </div>
+        <button class="card__open" type="button" aria-label="iPhone 17 Pro">
+          <span class="card__idx">02</span>
+          <span class="card__name" data-name-en="iPhone 17 Pro" data-name-fr="iPhone 17 Pro" data-name-ar="آيفون 17 برو">iPhone 17 Pro</span>
+          <span class="card__tag" data-tag-en="Product ad" data-tag-fr="Pub produit" data-tag-ar="إعلان منتج">Product ad</span>
+        </button>
+      </figure>
+      <figure class="card card--tall" data-id="watch" data-cat="product-ads" data-featured="1" data-search="apple watch ultra 2 product ad apple watch ultra 2 pub produit آبل ووتش ألترا 2 إعلان منتج product-ads">
+        <div class="card__media">
+          <img src="assets/work/watch.webp" width="820" height="1458" alt="Apple Watch Ultra 2 ad with titanium case and orange accent."
+               data-alt-en="Apple Watch Ultra 2 ad with titanium case and orange accent." data-alt-fr="Annonce Apple Watch Ultra 2, boîtier titane et accent orange." data-alt-ar="إعلان آبل ووتش ألترا 2 بهيكل تيتانيوم ولمسة برتقالية."
+               loading="eager" decoding="async">
+          <button class="card__save" type="button" aria-pressed="false" data-i18n-aria="card.save">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.5 3.5h11a1 1 0 0 1 1 1v16l-6.5-4.2L5.5 20.5v-16a1 1 0 0 1 1-1Z"/></svg>
+          </button>
+          <span class="card__badge" data-i18n="work.featured" hidden>Featured</span>
+        </div>
+        <button class="card__open" type="button" aria-label="Apple Watch Ultra 2">
+          <span class="card__idx">03</span>
+          <span class="card__name" data-name-en="Apple Watch Ultra 2" data-name-fr="Apple Watch Ultra 2" data-name-ar="آبل ووتش ألترا 2">Apple Watch Ultra 2</span>
+          <span class="card__tag" data-tag-en="Product ad" data-tag-fr="Pub produit" data-tag-ar="إعلان منتج">Product ad</span>
+        </button>
+      </figure>
+      <figure class="card card--tall" data-id="pixel" data-cat="product-ads" data-search="pixel 9 pro product ad pixel 9 pro pub produit بيكسل 9 برو إعلان منتج product-ads">
+        <div class="card__media">
+          <img src="assets/work/pixel.webp" width="820" height="1458" alt="Google Pixel 9 Pro ad with a warm light ring and an Arabic headline."
+               data-alt-en="Google Pixel 9 Pro ad with a warm light ring and an Arabic headline." data-alt-fr="Annonce Google Pixel 9 Pro, anneau de lumière chaud et titre en arabe." data-alt-ar="إعلان جوجل بيكسل 9 برو بحلقة ضوء دافئة وعنوان عربي."
+               loading="lazy" decoding="async">
+          <button class="card__save" type="button" aria-pressed="false" data-i18n-aria="card.save">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.5 3.5h11a1 1 0 0 1 1 1v16l-6.5-4.2L5.5 20.5v-16a1 1 0 0 1 1-1Z"/></svg>
+          </button>
+          <span class="card__badge" data-i18n="work.featured" hidden>Featured</span>
+        </div>
+        <button class="card__open" type="button" aria-label="Pixel 9 Pro">
+          <span class="card__idx">04</span>
+          <span class="card__name" data-name-en="Pixel 9 Pro" data-name-fr="Pixel 9 Pro" data-name-ar="بيكسل 9 برو">Pixel 9 Pro</span>
+          <span class="card__tag" data-tag-en="Product ad" data-tag-fr="Pub produit" data-tag-ar="إعلان منتج">Product ad</span>
+        </button>
+      </figure>
+      <figure class="card card--tall" data-id="bose" data-cat="product-ads" data-search="bose quietcomfort ultra product ad bose quietcomfort ultra pub produit بوز كوايت كومفورت ألترا إعلان منتج product-ads">
+        <div class="card__media">
+          <img src="assets/work/bose.webp" width="820" height="1458" alt="Bose QuietComfort Ultra ad on a candlelit surface."
+               data-alt-en="Bose QuietComfort Ultra ad on a candlelit surface." data-alt-fr="Annonce Bose QuietComfort Ultra sur un fond éclairé à la bougie." data-alt-ar="إعلان بوز كوايت كومفورت ألترا على سطح بضوء شموع."
+               loading="lazy" decoding="async">
+          <button class="card__save" type="button" aria-pressed="false" data-i18n-aria="card.save">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.5 3.5h11a1 1 0 0 1 1 1v16l-6.5-4.2L5.5 20.5v-16a1 1 0 0 1 1-1Z"/></svg>
+          </button>
+          <span class="card__badge" data-i18n="work.featured" hidden>Featured</span>
+        </div>
+        <button class="card__open" type="button" aria-label="Bose QuietComfort Ultra">
+          <span class="card__idx">05</span>
+          <span class="card__name" data-name-en="Bose QuietComfort Ultra" data-name-fr="Bose QuietComfort Ultra" data-name-ar="بوز كوايت كومفورت ألترا">Bose QuietComfort Ultra</span>
+          <span class="card__tag" data-tag-en="Product ad" data-tag-fr="Pub produit" data-tag-ar="إعلان منتج">Product ad</span>
+        </button>
+      </figure>
+      <figure class="card card--tall" data-id="airpods" data-cat="product-ads" data-search="airpods max product ad airpods max pub produit إيربودز ماكس إعلان منتج product-ads">
+        <div class="card__media">
+          <img src="assets/work/airpods.webp" width="820" height="1458" alt="AirPods Max ad with a floating headphone over a metal plinth."
+               data-alt-en="AirPods Max ad with a floating headphone over a metal plinth." data-alt-fr="Annonce AirPods Max, casque en lévitation au-dessus d&#x27;un socle métallique." data-alt-ar="إعلان إيربودز ماكس بسماعة معلّقة فوق قاعدة معدنية."
+               loading="lazy" decoding="async">
+          <button class="card__save" type="button" aria-pressed="false" data-i18n-aria="card.save">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.5 3.5h11a1 1 0 0 1 1 1v16l-6.5-4.2L5.5 20.5v-16a1 1 0 0 1 1-1Z"/></svg>
+          </button>
+          <span class="card__badge" data-i18n="work.featured" hidden>Featured</span>
+        </div>
+        <button class="card__open" type="button" aria-label="AirPods Max">
+          <span class="card__idx">06</span>
+          <span class="card__name" data-name-en="AirPods Max" data-name-fr="AirPods Max" data-name-ar="إيربودز ماكس">AirPods Max</span>
+          <span class="card__tag" data-tag-en="Product ad" data-tag-fr="Pub produit" data-tag-ar="إعلان منتج">Product ad</span>
+        </button>
+      </figure>
+      <figure class="card card--45" data-id="gaming" data-cat="campaigns" data-typo="1" data-featured="1" data-search="gaming series 2026 series · campaign gaming series 2026 série · campagne سلسلة الألعاب 2026 سلسلة · حملة campaigns">
+        <div class="card__media">
+          <img src="assets/work/gaming.webp" width="900" height="1125" alt="Gaming Series 2026 campaign poster, header reads AKRAM and AI content creator."
+               data-alt-en="Gaming Series 2026 campaign poster, header reads AKRAM and AI content creator." data-alt-fr="Affiche de campagne Gaming Series 2026, en-tête AKRAM et créateur de contenu IA." data-alt-ar="ملصق حملة سلسلة الألعاب 2026، الترويسة تحمل أكرم وصانع محتوى بالذكاء الاصطناعي."
+               loading="lazy" decoding="async">
+          <button class="card__save" type="button" aria-pressed="false" data-i18n-aria="card.save">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.5 3.5h11a1 1 0 0 1 1 1v16l-6.5-4.2L5.5 20.5v-16a1 1 0 0 1 1-1Z"/></svg>
+          </button>
+          <span class="card__badge" data-i18n="work.featured" hidden>Featured</span>
+        </div>
+        <button class="card__open" type="button" aria-label="Gaming Series 2026">
+          <span class="card__idx">07</span>
+          <span class="card__name" data-name-en="Gaming Series 2026" data-name-fr="Gaming Series 2026" data-name-ar="سلسلة الألعاب 2026">Gaming Series 2026</span>
+          <span class="card__tag" data-tag-en="Series · Campaign" data-tag-fr="Série · Campagne" data-tag-ar="سلسلة · حملة">Series · Campaign</span>
+        </button>
+      </figure>
+      <figure class="card card--45" data-id="mistakes" data-cat="carousels" data-typo="1" data-search="design mistakes carousel · teaching erreurs de design carrousel · pédagogie أخطاء التصميم كاروسيل · تعليم carousels">
+        <div class="card__media">
+          <img src="assets/work/mistakes.webp" width="900" height="1125" alt="Design mistakes carousel slide with an Arabic headline."
+               data-alt-en="Design mistakes carousel slide with an Arabic headline." data-alt-fr="Diapositive du carrousel Erreurs de design, titre en arabe." data-alt-ar="شريحة من كاروسيل أخطاء التصميم بعنوان عربي."
+               loading="lazy" decoding="async">
+          <button class="card__save" type="button" aria-pressed="false" data-i18n-aria="card.save">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.5 3.5h11a1 1 0 0 1 1 1v16l-6.5-4.2L5.5 20.5v-16a1 1 0 0 1 1-1Z"/></svg>
+          </button>
+          <span class="card__badge" data-i18n="work.featured" hidden>Featured</span>
+        </div>
+        <button class="card__open" type="button" aria-label="Design mistakes">
+          <span class="card__idx">08</span>
+          <span class="card__name" data-name-en="Design mistakes" data-name-fr="Erreurs de design" data-name-ar="أخطاء التصميم">Design mistakes</span>
+          <span class="card__tag" data-tag-en="Carousel · Teaching" data-tag-fr="Carrousel · Pédagogie" data-tag-ar="كاروسيل · تعليم">Carousel · Teaching</span>
+        </button>
+      </figure>
+      <figure class="card card--45" data-id="rog" data-cat="product-ads" data-search="rog strix g16 product ad rog strix g16 pub produit rog ستركس g16 إعلان منتج product-ads">
+        <div class="card__media">
+          <img src="assets/work/rog.webp" width="820" height="1093" alt="ASUS ROG Strix G16 ad with a red-lit laptop."
+               data-alt-en="ASUS ROG Strix G16 ad with a red-lit laptop." data-alt-fr="Annonce ASUS ROG Strix G16, portable éclairé en rouge." data-alt-ar="إعلان ASUS ROG ستركس G16 بحاسوب مضاء بالأحمر."
+               loading="lazy" decoding="async">
+          <button class="card__save" type="button" aria-pressed="false" data-i18n-aria="card.save">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.5 3.5h11a1 1 0 0 1 1 1v16l-6.5-4.2L5.5 20.5v-16a1 1 0 0 1 1-1Z"/></svg>
+          </button>
+          <span class="card__badge" data-i18n="work.featured" hidden>Featured</span>
+        </div>
+        <button class="card__open" type="button" aria-label="ROG Strix G16">
+          <span class="card__idx">09</span>
+          <span class="card__name" data-name-en="ROG Strix G16" data-name-fr="ROG Strix G16" data-name-ar="ROG ستركس G16">ROG Strix G16</span>
+          <span class="card__tag" data-tag-en="Product ad" data-tag-fr="Pub produit" data-tag-ar="إعلان منتج">Product ad</span>
+        </button>
+      </figure>
+      <figure class="card card--square" data-id="ps5" data-cat="product-ads" data-search="playstation 5 pro product ad playstation 5 pro pub produit بلايستيشن 5 برو إعلان منتج product-ads">
+        <div class="card__media">
+          <img src="assets/work/ps5.webp" width="1000" height="1000" alt="PlayStation 5 Pro ad with a blue glow behind the console."
+               data-alt-en="PlayStation 5 Pro ad with a blue glow behind the console." data-alt-fr="Annonce PlayStation 5 Pro, halo bleu derrière la console." data-alt-ar="إعلان بلايستيشن 5 برو بهالة زرقاء خلف الجهاز."
+               loading="lazy" decoding="async">
+          <button class="card__save" type="button" aria-pressed="false" data-i18n-aria="card.save">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.5 3.5h11a1 1 0 0 1 1 1v16l-6.5-4.2L5.5 20.5v-16a1 1 0 0 1 1-1Z"/></svg>
+          </button>
+          <span class="card__badge" data-i18n="work.featured" hidden>Featured</span>
+        </div>
+        <button class="card__open" type="button" aria-label="PlayStation 5 Pro">
+          <span class="card__idx">10</span>
+          <span class="card__name" data-name-en="PlayStation 5 Pro" data-name-fr="PlayStation 5 Pro" data-name-ar="بلايستيشن 5 برو">PlayStation 5 Pro</span>
+          <span class="card__tag" data-tag-en="Product ad" data-tag-fr="Pub produit" data-tag-ar="إعلان منتج">Product ad</span>
+        </button>
+      </figure>
+      <figure class="card card--square" data-id="switch" data-cat="product-ads" data-search="nintendo switch 2 product ad nintendo switch 2 pub produit نينتندو سويتش 2 إعلان منتج product-ads">
+        <div class="card__media">
+          <img src="assets/work/switch.webp" width="1000" height="1000" alt="Nintendo Switch 2 ad on a red and blue split background."
+               data-alt-en="Nintendo Switch 2 ad on a red and blue split background." data-alt-fr="Annonce Nintendo Switch 2 sur fond rouge et bleu." data-alt-ar="إعلان نينتندو سويتش 2 على خلفية حمراء وزرقاء."
+               loading="lazy" decoding="async">
+          <button class="card__save" type="button" aria-pressed="false" data-i18n-aria="card.save">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.5 3.5h11a1 1 0 0 1 1 1v16l-6.5-4.2L5.5 20.5v-16a1 1 0 0 1 1-1Z"/></svg>
+          </button>
+          <span class="card__badge" data-i18n="work.featured" hidden>Featured</span>
+        </div>
+        <button class="card__open" type="button" aria-label="Nintendo Switch 2">
+          <span class="card__idx">11</span>
+          <span class="card__name" data-name-en="Nintendo Switch 2" data-name-fr="Nintendo Switch 2" data-name-ar="نينتندو سويتش 2">Nintendo Switch 2</span>
+          <span class="card__tag" data-tag-en="Product ad" data-tag-fr="Pub produit" data-tag-ar="إعلان منتج">Product ad</span>
+        </button>
+      </figure>
+      <figure class="card card--square" data-id="dog" data-cat="3d" data-search="character study 3d · composite étude de personnage 3d · compositing دراسة شخصية ثلاثي الأبعاد · تركيب 3d">
+        <div class="card__media">
+          <img src="assets/work/dog.webp" width="900" height="900" alt="Character study of a felt dog with 3D app icons."
+               data-alt-en="Character study of a felt dog with 3D app icons." data-alt-fr="Étude de personnage, chien en feutrine avec icônes d&#x27;applications 3D." data-alt-ar="دراسة شخصية لكلب من اللباد مع أيقونات تطبيقات ثلاثية الأبعاد."
+               loading="lazy" decoding="async">
+          <button class="card__save" type="button" aria-pressed="false" data-i18n-aria="card.save">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.5 3.5h11a1 1 0 0 1 1 1v16l-6.5-4.2L5.5 20.5v-16a1 1 0 0 1 1-1Z"/></svg>
+          </button>
+          <span class="card__badge" data-i18n="work.featured" hidden>Featured</span>
+        </div>
+        <button class="card__open" type="button" aria-label="Character study">
+          <span class="card__idx">12</span>
+          <span class="card__name" data-name-en="Character study" data-name-fr="Étude de personnage" data-name-ar="دراسة شخصية">Character study</span>
+          <span class="card__tag" data-tag-en="3D · Composite" data-tag-fr="3D · Compositing" data-tag-ar="ثلاثي الأبعاد · تركيب">3D · Composite</span>
+        </button>
+      </figure>
+    </div>
+
+    <p class="empty" id="empty" hidden data-i18n="work.empty">Nothing matches that search.</p>
+
+    <a class="band" href="https://instagram.com/_ak4lm" target="_blank" rel="noopener" data-reveal>
+      <span class="band__t" data-i18n="band.t">More pieces, posted as they are finished</span>
       <span class="band__h">@_ak4lm <span aria-hidden="true">↗</span></span>
     </a>
   </section>
 
   <section class="about" id="about">
-    <span class="pill"><span class="dot"></span>About</span>
-    <p class="about__text">I'm Akram <span class="about__ar">أكرم</span>, an AI content creator in Agadir. I start with the type: what it says, how much room it needs, where the eye lands. The render has to earn the rest. <em>Nothing decorative.</em></p>
-    <dl class="facts">
-      <div><dt class="micro">Based</dt><dd>Agadir, Morocco</dd></div>
-      <div><dt class="micro">Focus</dt><dd>Product ads, series &amp; carousels, UI/UX</dd></div>
-      <div><dt class="micro">Status</dt><dd><span class="dot dot--live"></span>Open for commissions</dd></div>
+    <div class="about__head" data-reveal>
+      <span class="pill"><span class="dot"></span><span data-i18n="about.pill">About</span></span>
+    </div>
+    <p class="about__text" data-reveal data-i18n-html="about.text">I'm Akram <span class="about__ar">أكرم</span>, an AI content creator in Agadir. I start with the type: what it says, how much room it needs, where the eye lands. The render has to earn the rest. <em>Nothing decorative.</em></p>
+    <dl class="facts" data-reveal>
+      <div><dt class="micro" data-i18n="about.based">Based</dt><dd data-i18n="about.basedV">Agadir, Morocco</dd></div>
+      <div><dt class="micro" data-i18n="about.focus">Focus</dt><dd data-i18n="about.focusV">Product ads, series &amp; carousels, UI/UX</dd></div>
+      <div><dt class="micro" data-i18n="about.status">Status</dt><dd><span class="dot dot--live"></span><span data-i18n="about.statusV">Open for commissions</span></dd></div>
     </dl>
   </section>
 
   <section class="contact" id="contact">
-    <span class="pill"><span class="dot"></span>Contact</span>
-    <h2 class="contact__h2">Have a product that needs a campaign?</h2>
-    <a class="contact__link" href="https://instagram.com/_ak4lm" target="_blank" rel="noopener">@_ak4lm<span class="contact__ar" aria-hidden="true">↗</span></a>
-    <p class="contact__note">Product ads, campaign visuals, carousels or interface work. A DM is enough to start.</p>
+    <div class="contact__copy" data-reveal>
+      <span class="pill"><span class="dot"></span><span data-i18n="contact.pill">Contact</span></span>
+      <h2 class="contact__h2" data-i18n="contact.h2">Have a product that needs a campaign?</h2>
+      <p class="contact__note" data-i18n="contact.note">Product ads, campaign visuals, carousels or interface work. Tell me what you are launching and when it has to land.</p>
+      <a class="contact__link" href="https://instagram.com/_ak4lm" target="_blank" rel="noopener">@_ak4lm<span class="contact__ar" aria-hidden="true">↗</span></a>
+    </div>
+    <form class="form" id="form" novalidate data-reveal>
+      <div class="field">
+        <label class="micro" for="f-name" data-i18n="form.name">Name</label>
+        <input id="f-name" name="name" type="text" autocomplete="name" required>
+      </div>
+      <div class="field">
+        <label class="micro" for="f-email" data-i18n="form.email">Email</label>
+        <input id="f-email" name="email" type="email" autocomplete="email" required>
+      </div>
+      <div class="field">
+        <label class="micro" for="f-msg" data-i18n="form.msg">Message</label>
+        <textarea id="f-msg" name="message" rows="4" required></textarea>
+      </div>
+      <button class="btn btn--primary form__send" type="submit" data-i18n="form.send">Send the message</button>
+      <p class="form__hint micro" data-i18n="form.hint">Opens your mail app with the message ready to send.</p>
+      <p class="form__status" id="form-status" role="status"></p>
+    </form>
   </section>
 
 </main>
 
 <footer class="foot">
   <span class="micro">© 2026 Akram LM</span>
-  <span class="micro foot__mid">Agadir, Morocco</span>
-  <a class="micro foot__top" href="#top">Back to top ↑</a>
+  <span class="micro foot__mid" data-i18n="foot.set">Set in Inter Tight, Instrument Serif and Noto Sans Arabic</span>
+  <a class="micro foot__top" href="#top"><span data-i18n="foot.top">Back to top</span> ↑</a>
 </footer>
 
 <div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Work preview">
   <div class="lightbox__bar">
     <span class="lightbox__count" id="lb-count">01 / 12</span>
-    <button class="lightbox__close" id="lb-close" type="button">Close ×</button>
+    <button class="lightbox__close" id="lb-close" type="button"><span data-i18n="lb.close">Close</span> ×</button>
   </div>
   <figure class="lightbox__fig">
     <img id="lb-img" src="" alt="">
     <figcaption class="lightbox__cap"><span id="lb-name"></span><span id="lb-tag"></span></figcaption>
   </figure>
   <div class="lightbox__nav">
-    <button id="lb-prev" type="button" aria-label="Previous piece">←</button>
-    <button id="lb-next" type="button" aria-label="Next piece">→</button>
+    <button id="lb-prev" type="button" data-i18n-aria="lb.prev">←</button>
+    <button id="lb-next" type="button" data-i18n-aria="lb.next">→</button>
   </div>
 </div>
 
