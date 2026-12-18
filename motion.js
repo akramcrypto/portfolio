@@ -69,6 +69,23 @@ export function createMotion(ctx) {
       });
     });
 
+    /* elements tagged above come after the page's own reveal observer ran,
+       so give them their own observer (and a failsafe) */
+    var lateReveals = $$('[data-reveal]').filter(function (el) { return !el.classList.contains('is-in'); });
+    if (lateReveals.length) {
+      var lateIO = new IntersectionObserver(function (entries) {
+        entries.forEach(function (en) {
+          if (!en.isIntersecting) return;
+          en.target.classList.add('is-in');
+          lateIO.unobserve(en.target);
+        });
+      }, { rootMargin: '0px 0px -6% 0px', threshold: 0.05 });
+      lateReveals.forEach(function (el) { lateIO.observe(el); });
+      window.setTimeout(function () {
+        lateReveals.forEach(function (el) { el.classList.add('is-in'); });
+      }, 1500);
+    }
+
     /* card entrances, staggered by column */
     var cardIO = new IntersectionObserver(function (entries) {
       entries.forEach(function (en) {
