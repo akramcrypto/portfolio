@@ -145,7 +145,17 @@
     root.lang = lang;
     root.dir = (lang === 'ar') ? 'rtl' : 'ltr';
 
-    $$('[data-i18n]').forEach(function (el) { el.textContent = t(el.getAttribute('data-i18n')); });
+    $$('[data-i18n]').forEach(function (el) {
+      var val = t(el.getAttribute('data-i18n'));
+      var keep = el.querySelector('[data-count-for]');
+      if (keep) {
+        var first = el.firstChild;
+        if (first && first.nodeType === 3) first.nodeValue = val;
+        else el.insertBefore(document.createTextNode(val), keep);
+      } else {
+        el.textContent = val;
+      }
+    });
     $$('[data-i18n-html]').forEach(function (el) { el.innerHTML = t(el.getAttribute('data-i18n-html')); });
     $$('[data-i18n-placeholder]').forEach(function (el) { el.placeholder = t(el.getAttribute('data-i18n-placeholder')); });
     $$('[data-i18n-aria]').forEach(function (el) { el.setAttribute('aria-label', t(el.getAttribute('data-i18n-aria'))); });
