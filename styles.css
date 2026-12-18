@@ -465,7 +465,7 @@ html.motion .hero__visual{
   transform:translate3d(calc(var(--px,0) * 7px),calc(var(--py,0) * 7px),0);
   transition:transform .55s var(--ease);
 }
-html.motion .shot{transform:translate3d(0,var(--hero-y,0px),0);will-change:transform}
+html.motion .shot{transform:translate3d(0,min(var(--hero-y,0px),var(--hero-cap,40px)),0);will-change:transform}
 html.motion .hero__visual::before{animation:heroDrift 24s ease-in-out infinite}
 @keyframes heroDrift{
   0%,100%{transform:translate3d(0,0,0) scale(1);opacity:.85}
@@ -556,6 +556,7 @@ html.motion .strip__list.is-marquee:hover{animation-play-state:paused}
 }
 [dir="rtl"] html.motion .strip__list.is-marquee{animation-direction:reverse}
 @media(max-width:899px){
+  :root{--hero-cap:16px}
   .strip{display:block}
   .strip__label{display:block;margin-block-end:10px}
   html.motion .strip__list.is-marquee,
