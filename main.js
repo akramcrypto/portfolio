@@ -32,7 +32,16 @@ import { createMotion } from './motion.js?v=18';
       'cat.carousels': 'Carousels', 'cat.posters': 'Posters', 'cat.sports': 'Sports', 'cat.typography': 'Typography', 'cat.3d': '3D & composite', 'cat.saved': 'Saved',
       'band.t': 'More pieces, posted as they are finished',
       'about.pill': 'About',
-      'about.text': 'I\u2019m Akram <span class="about__ar">\u0623\u0643\u0631\u0645</span>, an AI content creator in Agadir. I start with the type: what it says, how much room it needs, where the eye lands. The render has to earn the rest. <em>Nothing decorative.</em>',
+      'about.s1t': 'Product ads', 'about.s1': 'Launch visuals and ad sets, bilingual headlines, built for feed and story.',
+      'about.s2t': 'Campaigns & carousels', 'about.s2': 'Key visuals and frame sequences that carry one idea across a whole set.',
+      'about.s3t': 'Type & posters', 'about.s3': 'Poster series, type-led artwork and print-ready masters.',
+      'about.s1t': 'Publicités produit', 'about.s1': 'Visuels de lancement et séries d\u2019annonces, titres bilingues, pensés pour le feed et la story.',
+      'about.s2t': 'Campagnes & carrousels', 'about.s2': 'Visuels clés et séquences qui portent une idée sur toute la série.',
+      'about.s3t': 'Typographie & affiches', 'about.s3': 'Séries d\u2019affiches, compositions typographiques et fichiers prêts à imprimer.',
+      'about.s1t': 'إعلانات المنتجات', 'about.s1': 'صور الإطلاق ومجموعات الإعلانات بعناوين بلغتين، مهيّأة للفيد والستوري.',
+      'about.s2t': 'الحملات والكاروسيل', 'about.s2': 'صورة رئيسية وتسلسل إطارات يحمل فكرة واحدة عبر المجموعة.',
+      'about.s3t': 'الخطوط والملصقات', 'about.s3': 'سلاسل ملصقات وأعمال خطية وملفات جاهزة للطباعة.',
+      'about.text': 'I\u2019m Akram <span class="about__ar">\u0623\u0643\u0631\u0645</span>, an AI content creator in Agadir. I take a product launch from the headline down: the line, the type, the render, the crop it ships in. <em>Nothing decorative.</em>',
       'about.based': 'Based', 'about.basedV': 'Agadir, Morocco',
       'about.focus': 'Focus', 'about.focusV': 'Product ads, series & carousels, UI/UX',
       'about.status': 'Status', 'about.statusV': 'Open for commissions',
@@ -68,7 +77,7 @@ import { createMotion } from './motion.js?v=18';
       'cat.carousels': 'Carrousels', 'cat.posters': 'Affiches', 'cat.sports': 'Sport', 'cat.typography': 'Typographie', 'cat.3d': '3D & compositing', 'cat.saved': 'Enregistr\u00e9s',
       'band.t': 'D\u2019autres pi\u00e8ces, publi\u00e9es au fur et \u00e0 mesure',
       'about.pill': '\u00c0 propos',
-      'about.text': 'Je suis Akram <span class="about__ar">\u0623\u0643\u0631\u0645</span>, cr\u00e9ateur de contenu IA \u00e0 Agadir. Je commence par la typographie : ce qu\u2019elle dit, l\u2019espace qu\u2019il lui faut, o\u00f9 l\u2019\u0153il se pose. Le rendu doit m\u00e9riter le reste. <em>Rien de d\u00e9coratif.</em>',
+      'about.text': 'Je suis Akram <span class="about__ar">\u0623\u0643\u0631\u0645</span>, cr\u00e9ateur de contenu IA \u00e0 Agadir. Je prends un lancement produit depuis le titre jusqu\u2019au recadrage : la phrase, la typographie, le rendu, le format final. <em>Rien de d\u00e9coratif.</em>',
       'about.based': 'Bas\u00e9 \u00e0', 'about.basedV': 'Agadir, Maroc',
       'about.focus': 'Sp\u00e9cialit\u00e9s', 'about.focusV': 'Pubs produit, s\u00e9ries & carrousels, UI/UX',
       'about.status': 'Statut', 'about.statusV': 'Disponible pour missions',
@@ -104,7 +113,7 @@ import { createMotion } from './motion.js?v=18';
       'cat.carousels': 'كاروسيل', 'cat.posters': 'ملصقات', 'cat.sports': 'رياضة', 'cat.typography': 'تايبوغرافي', 'cat.3d': 'ثلاثي الأبعاد', 'cat.saved': 'المحفوظة',
       'band.t': 'أعمال أخرى تُنشر أولًا بأول',
       'about.pill': 'نبذة',
-      'about.text': 'أنا أكرم، صانع محتوى بالذكاء الاصطناعي من أكادير. أبدأ بالخط: ما يقوله، وكم مساحة يحتاج، وأين تقع العين. ثم على الصورة أن تستحق الباقي. <em>لا شيء للزينة.</em>',
+      'about.text': 'أنا أكرم، صانع محتوى بالذكاء الاصطناعي من أكادير. آخذ إطلاق المنتج من العنوان حتى القصّة النهائية: الجملة، والخط، والصورة، والمقاس الذي يُنشر به. <em>لا شيء للزينة.</em>',
       'about.based': 'المقر', 'about.basedV': 'أكادير، المغرب',
       'about.focus': 'التخصص', 'about.focusV': 'إعلانات منتجات، سلاسل وكاروسيل، واجهات',
       'about.status': 'الحالة', 'about.statusV': 'متاح للعمل',
@@ -246,9 +255,35 @@ import { createMotion } from './motion.js?v=18';
     if (toggle) toggle.setAttribute('aria-pressed', String(state.filter === 'saved'));
   }
 
+  function syncURL() {
+    if (!history.replaceState) return;
+    var parts = [];
+    if (state.filter && state.filter !== 'all') parts.push('category=' + encodeURIComponent(state.filter));
+    if (state.q) parts.push('q=' + encodeURIComponent(state.q));
+    var url = location.pathname + (parts.length ? '?' + parts.join('&') : '') + (state.filter === 'all' && !state.q ? '' : '');
+    if (url !== location.pathname + location.search) history.replaceState(null, '', url);
+  }
+
+  function applyURL() {
+    var params = new URLSearchParams(location.search);
+    var cat = params.get('category');
+    var query = params.get('q') || '';
+    if (cat && $$('.chip').some(function (c) { return c.getAttribute('data-filter') === cat; })) {
+      state.filter = cat;
+    } else {
+      state.filter = 'all';
+    }
+    state.q = query.trim().toLowerCase();
+    if (q) q.value = query;
+    if (qClear) qClear.hidden = !state.q;
+    render();
+    if (motionAPI.motionOn()) motionAPI.renderMotion();
+  }
+
   $$('.chip').forEach(function (chip) {
     chip.addEventListener('click', function () {
       state.filter = chip.getAttribute('data-filter');
+      syncURL();
       motionAPI.renderMotion();
       if (state.filter === 'saved' && !countFor('saved')) {
         state.filter = 'all'; render();
@@ -262,13 +297,18 @@ import { createMotion } from './motion.js?v=18';
       state.q = q.value.trim().toLowerCase();
       if (qClear) qClear.hidden = !state.q;
       render();
+      syncURL();
     });
   }
   if (qClear) {
     qClear.addEventListener('click', function () {
-      q.value = ''; state.q = ''; qClear.hidden = true; render(); q.focus();
+      q.value = ''; state.q = ''; qClear.hidden = true; render(); syncURL(); q.focus();
     });
   }
+
+  /* a filtered view is a shareable URL; back/forward restores it */
+  applyURL();
+  window.addEventListener('popstate', function () { applyURL(); });
 
   /* ── saved ──────────────────────────────────────────── */
   function persistSaved() {
@@ -323,6 +363,8 @@ import { createMotion } from './motion.js?v=18';
     lbName.textContent = card.querySelector('.card__name').textContent;
     lbTag.textContent = card.querySelector('.card__tag').textContent;
     lbCount.textContent = pad(lbIndex + 1) + ' / ' + pad(visible.length);
+    var caseLink = document.getElementById('lb-case');
+    if (caseLink) caseLink.href = 'work/' + card.getAttribute('data-id') + '.html';
     if (motionAPI.motionOn()) {
       lbImg.style.opacity = '0';
       requestAnimationFrame(function () {
@@ -373,6 +415,13 @@ import { createMotion } from './motion.js?v=18';
     if (!lb || lb.hidden) return;
     var rtl = document.documentElement.dir === 'rtl';
     if (e.key === 'Escape') { e.preventDefault(); closeLb(); }
+    else if (e.key === 'Tab') {
+      var f = lb.querySelectorAll('a[href], button:not([disabled]), input:not([disabled]), [tabindex]:not([tabindex="-1"])');
+      if (!f.length) return;
+      var first = f[0], last = f[f.length - 1];
+      if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+      else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+    }
     else if (e.key === 'ArrowLeft') { e.preventDefault(); show(lbIndex + (rtl ? 1 : -1)); }
     else if (e.key === 'ArrowRight') { e.preventDefault(); show(lbIndex + (rtl ? -1 : 1)); }
   });
