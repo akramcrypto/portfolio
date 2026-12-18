@@ -79,7 +79,7 @@
   --text-primary:var(--paper);
   --text-secondary:rgba(242,240,234,.66);
   --text-muted:rgba(242,240,234,.50);
-  --text-faint:rgba(242,240,234,.34);
+  --text-faint:rgba(242,240,234,.50);
 
   /* accent — cyan carries every signal: links, focus, active filter,
      saved state, the dot. No second accent: the work supplies the colour. */
@@ -328,7 +328,7 @@ input,textarea{font:inherit}
 }
 .strip__label{flex:none}
 .strip__list{display:flex;flex-wrap:wrap;align-items:center;gap:12px clamp(16px,3vw,40px);margin:0;padding:0;list-style:none}
-.strip__list li{font-size:clamp(.92rem,1.25vw,1.1rem);font-weight:500;color:rgba(240,238,232,.40);transition:color .3s var(--ease)}
+.strip__list li{font-size:clamp(.92rem,1.25vw,1.1rem);font-weight:500;color:rgba(242,240,234,.54);transition:color .3s var(--ease)}
 .strip__list li:hover{color:rgba(240,238,232,.85)}
 
 /* ── work ──────────────────────────────────────────────── */
