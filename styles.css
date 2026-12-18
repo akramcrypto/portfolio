@@ -32,6 +32,13 @@
   font-family:'JetBrains Mono';font-style:normal;font-weight:100 800;font-display:swap;
   src:url('assets/fonts/jetbrains-mono-var.woff2') format('woff2');
 }
+/* four glyphs for the inline name in the English page, so the full Arabic
+   face only downloads when the page is actually in Arabic */
+@font-face{
+  font-family:'Noto Arabic Inline';font-style:normal;font-weight:400 700;font-display:swap;
+  src:url('assets/fonts/noto-arabic-inline.woff2') format('woff2');
+  unicode-range:U+0623,U+0643,U+0631,U+0645;
+}
 @font-face{
   font-family:'Noto Sans Arabic';font-style:normal;font-weight:400 700;font-display:swap;
   src:url('assets/fonts/noto-arabic.woff2') format('woff2');
@@ -470,7 +477,7 @@ input,textarea{font:inherit}
   line-height:1.14;letter-spacing:var(--tr-head);
 }
 .about__text em{font-style:normal;font-weight:700;color:var(--accent)}
-.about__ar{font-family:var(--arabic)}
+.about__ar{font-family:'Noto Arabic Inline',var(--arabic)}
 .facts{
   display:grid;grid-template-columns:1fr;gap:clamp(14px,2vw,20px);
   margin:clamp(28px,4.4vw,50px) 0 0;padding-block-start:clamp(20px,3vw,28px);
@@ -601,7 +608,7 @@ input,textarea{font:inherit}
 }
 [dir="rtl"] .about__text{font-size:clamp(1.35rem,2.8vw,2.15rem);line-height:1.6}
 [dir="rtl"] .about__text em{font-style:normal;font-weight:700}
-[dir="rtl"] .about__ar{font-family:var(--arabic)}
+[dir="rtl"] .about__ar{font-family:'Noto Arabic Inline',var(--arabic)}
 [dir="rtl"] .micro,[dir="rtl"] .pill,[dir="rtl"] .chip,[dir="rtl"] .card__tag,
 [dir="rtl"] .card__idx,[dir="rtl"] .result,[dir="rtl"] .lightbox__cap span:last-child,
 [dir="rtl"] .form__hint{
