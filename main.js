@@ -43,7 +43,7 @@ import { createMotion } from './motion.js?v=18';
       'form.hint': 'Opens your mail app with the message ready to send.',
       'form.err': 'Please add your name, a valid email and a message.',
       'form.ready': 'Your mail app should open with the message. If nothing happens, write to {email}.',
-      'foot.set': 'Set in Inter Tight, Instrument Serif and Noto Sans Arabic', 'foot.top': 'Back to top',
+      'foot.set': 'Set in Bricolage Grotesque, Instrument Sans and Noto Sans Arabic', 'foot.top': 'Back to top',
       'lb.close': 'Close', 'lb.prev': 'Previous piece', 'lb.next': 'Next piece'
     },
     fr: {
@@ -79,7 +79,7 @@ import { createMotion } from './motion.js?v=18';
       'form.hint': 'Ouvre votre application mail avec le message pr\u00eat.',
       'form.err': 'Ajoutez votre nom, un e-mail valide et un message.',
       'form.ready': 'Votre application mail devrait s\u2019ouvrir. Sinon, \u00e9crivez \u00e0 {email}.',
-      'foot.set': 'Compos\u00e9 en Inter Tight, Instrument Serif et Noto Sans Arabic', 'foot.top': 'Haut de page',
+      'foot.set': 'Compos\u00e9 en Bricolage Grotesque, Instrument Sans et Noto Sans Arabic', 'foot.top': 'Haut de page',
       'lb.close': 'Fermer', 'lb.prev': 'Pi\u00e8ce pr\u00e9c\u00e9dente', 'lb.next': 'Pi\u00e8ce suivante'
     },
     ar: {
@@ -115,7 +115,7 @@ import { createMotion } from './motion.js?v=18';
       'form.hint': 'يفتح تطبيق البريد ورسالتك جاهزة للإرسال.',
       'form.err': 'أضف اسمك وبريدًا صحيحًا ورسالة.',
       'form.ready': 'يفترض أن يفتح تطبيق البريد رسالتك. إن لم يحدث، راسلني على {email}.',
-      'foot.set': 'مُصفّ بخطوط Inter Tight وInstrument Serif وNoto Sans Arabic', 'foot.top': 'إلى الأعلى',
+      'foot.set': 'مُصفّ بخطوط Bricolage Grotesque وInstrument Sans وNoto Sans Arabic', 'foot.top': 'إلى الأعلى',
       'lb.close': 'إغلاق', 'lb.prev': 'العمل السابق', 'lb.next': 'العمل التالي'
     }
   };
