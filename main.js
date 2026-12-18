@@ -24,7 +24,7 @@
       'work.h2': 'Product ads and campaign visuals',
       'work.note': 'AI-directed renders, typeset and lit into finished ads. Bilingual headlines, one accent colour, no decoration.',
       'work.filterAria': 'Filter work', 'work.search': 'Search the work', 'work.clear': 'Clear search',
-      'work.featured': 'Featured', 'work.empty': 'Nothing matches that search.', 'work.count': '{n} pieces',
+      'work.featured': 'Featured', 'work.empty': 'Nothing matches that search.', 'work.count': '{n} pieces', 'work.count1': '{n} piece',
       'card.save': 'Save to favourites',
       'cat.all': 'All', 'cat.product-ads': 'Product ads', 'cat.campaigns': 'Campaigns',
       'cat.carousels': 'Carousels', 'cat.typography': 'Typography', 'cat.3d': '3D & composite', 'cat.saved': 'Saved',
@@ -60,7 +60,7 @@
       'work.h2': 'Pubs produit et visuels de campagne',
       'work.note': 'Rendus dirig\u00e9s par IA, compos\u00e9s et \u00e9clair\u00e9s en annonces finies. Titres bilingues, une couleur d\u2019accent, aucune d\u00e9coration.',
       'work.filterAria': 'Filtrer les projets', 'work.search': 'Rechercher', 'work.clear': 'Effacer la recherche',
-      'work.featured': 'S\u00e9lection', 'work.empty': 'Aucun r\u00e9sultat.', 'work.count': '{n} pi\u00e8ces',
+      'work.featured': 'S\u00e9lection', 'work.empty': 'Aucun r\u00e9sultat.', 'work.count': '{n} pi\u00e8ces', 'work.count1': '{n} pi\u00e8ce',
       'card.save': 'Ajouter aux favoris',
       'cat.all': 'Tout', 'cat.product-ads': 'Pubs produit', 'cat.campaigns': 'Campagnes',
       'cat.carousels': 'Carrousels', 'cat.typography': 'Typographie', 'cat.3d': '3D & compositing', 'cat.saved': 'Enregistr\u00e9s',
@@ -96,7 +96,7 @@
       'work.h2': 'إعلانات منتجات ومرئيات حملات',
       'work.note': 'صور موجّهة بالذكاء الاصطناعي، مصفوفة ومضاءة كإعلانات نهائية. عناوين بلغتين، لون مميز واحد، بلا زخرفة.',
       'work.filterAria': 'تصفية الأعمال', 'work.search': 'ابحث في الأعمال', 'work.clear': 'مسح البحث',
-      'work.featured': 'مميّز', 'work.empty': 'لا نتائج مطابقة.', 'work.count': '{n} عمل',
+      'work.featured': 'مميّز', 'work.empty': 'لا نتائج مطابقة.', 'work.count': '{n} عمل', 'work.count1': 'عمل واحد',
       'card.save': 'أضف إلى المفضلة',
       'cat.all': 'الكل', 'cat.product-ads': 'إعلانات منتجات', 'cat.campaigns': 'حملات',
       'cat.carousels': 'كاروسيل', 'cat.typography': 'تايبوغرافي', 'cat.3d': 'ثلاثي الأبعاد', 'cat.saved': 'المحفوظة',
@@ -222,7 +222,7 @@
       else chip.hidden = false;
     });
     var res = $('#result');
-    if (res) res.textContent = t('work.count').replace('{n}', String(shown));
+    if (res) res.textContent = t(shown === 1 ? 'work.count1' : 'work.count').replace('{n}', String(shown));
     var empty = $('#empty');
     if (empty) empty.hidden = shown > 0;
     var toggle = $('#saved-toggle');
