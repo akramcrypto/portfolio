@@ -270,6 +270,9 @@ input,textarea{font:inherit}
 .saved-btn[aria-pressed="true"] .ic{fill:currentColor;stroke:currentColor}
 .nav__cta{display:none}
 @media(min-width:560px){.nav__cta{display:inline-flex}}
+@media(min-width:560px) and (max-width:859px){
+  .nav__links{justify-content:flex-start;gap:clamp(24px,4vw,40px);padding-block-start:2px}
+}
 @media(min-width:860px){
   .nav{flex-wrap:nowrap;padding-block:14px}
   .nav__links{order:0;width:auto;gap:26px;padding:0}
@@ -855,7 +858,7 @@ html.motion .strip__list.is-marquee:hover{animation-play-state:paused}
 /* ── 3d icon family ────────────────────────────────────── */
 .ic3{display:block;width:100%;height:100%;overflow:visible}
 .svc__ic{
-  display:inline-flex;width:clamp(46px,5.4vw,56px);height:clamp(46px,5.4vw,56px);
+  display:inline-flex;width:clamp(48px,5.4vw,56px);height:clamp(48px,5.4vw,56px);
   margin-block-end:clamp(12px,1.7vw,16px);
   transition:transform var(--dur-2) var(--ease);
 }
