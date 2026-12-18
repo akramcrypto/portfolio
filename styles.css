@@ -815,3 +815,11 @@ html.motion .strip__list.is-marquee:hover{animation-play-state:paused}
 @media(min-width:760px){.services{grid-template-columns:repeat(3,1fr)}}
 [dir="rtl"] .services h3{font-family:var(--arabic)}
 [dir="rtl"] .services p{font-family:var(--arabic);line-height:var(--lh-ar-body)}
+
+/* case pages in Arabic */
+[dir="rtl"] .case__h1{font-family:var(--arabic);line-height:var(--lh-ar-display);letter-spacing:0}
+[dir="rtl"] .case__eyebrow,[dir="rtl"] .case__meta dt,[dir="rtl"] .case__step .micro{font-family:var(--arabic);letter-spacing:0}
+[dir="rtl"] .case__meta dd,[dir="rtl"] .case__body p,[dir="rtl"] .case__step-n{font-family:var(--arabic);line-height:var(--lh-ar-body)}
+[dir="rtl"] .case__body p{line-height:var(--lh-ar-body)}
+[dir="rtl"] .case__step .ic{transform:scaleX(-1)}
+[dir="rtl"] .case__step--next{align-items:flex-start;text-align:start}
