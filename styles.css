@@ -746,3 +746,72 @@ html.motion .strip__list.is-marquee:hover{animation-play-state:paused}
   .progress{display:none}
   html.motion .strip__list.is-marquee{animation:none}
 }
+
+/* ── case pages ────────────────────────────────────────────
+   One page per piece: the work at size, then the facts.
+   Same tokens, same nav and footer as the grid. */
+.case{padding:clamp(28px,4vw,56px) var(--pad) clamp(40px,6vw,72px);max-width:1180px;margin-inline:auto}
+.case__eyebrow{margin:0;color:var(--text-faint)}
+.case__h1{
+  margin:14px 0 0;font-family:var(--display);font-weight:700;
+  font-size:var(--fs-3xl);line-height:var(--lh-head);letter-spacing:var(--tr-head);
+  max-width:24ch;text-wrap:balance;
+}
+.case__meta{
+  display:flex;flex-wrap:wrap;gap:clamp(18px,3vw,44px);
+  margin:clamp(18px,2.6vw,26px) 0 0;padding-block:16px;
+  border-block:1px solid var(--border);
+}
+.case__meta dt{margin:0}
+.case__meta dd{margin:6px 0 0;font-size:var(--fs-md)}
+.case__fig{margin:clamp(22px,3.4vw,36px) 0 0}
+.case__fig img{
+  width:100%;height:auto;border-radius:var(--r-md);
+  border:1px solid var(--border);background:var(--surface-raised);
+}
+.case__body{
+  display:grid;gap:clamp(20px,3vw,32px);
+  margin:clamp(26px,4vw,44px) 0 0;
+}
+.case__body h2{margin:0 0 8px}
+.case__body p{margin:0;max-width:62ch;color:var(--text-secondary);font-size:var(--fs-lg);line-height:1.6}
+.case__nav{
+  display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;
+  margin:clamp(34px,5vw,56px) 0 0;padding-block-start:clamp(18px,2.6vw,26px);
+  border-block-start:1px solid var(--border);
+}
+.case__step{
+  display:inline-flex;flex-direction:column;gap:4px;
+  padding:12px 16px;border:1px solid var(--border);border-radius:var(--r-sm);
+  transition:border-color var(--dur-1) var(--ease),color var(--dur-1) var(--ease);
+}
+.case__step:hover{border-color:var(--accent-line-strong);color:var(--accent)}
+.case__step .ic{width:16px;height:16px;margin-block-start:6px}
+.case__step-n{font-family:var(--display);font-weight:600;font-size:var(--fs-md)}
+.case__step--next{align-items:flex-end;text-align:end}
+.case__back{margin:clamp(18px,2.6vw,26px) 0 0}
+@media(min-width:760px){.case__body{grid-template-columns:repeat(3,1fr)}}
+
+/* card → case link, sits under the piece title */
+.card__case{
+  display:inline-flex;align-items:center;gap:6px;
+  margin:0 5px 6px;padding:2px 0;
+  font-family:var(--mono);font-size:var(--fs-2xs);letter-spacing:.14em;text-transform:uppercase;
+  color:var(--text-faint);transition:color var(--dur-1) var(--ease);
+}
+.card__case .ic{width:14px;height:14px}
+.card__case:hover{color:var(--accent)}
+.card:focus-within .card__case{color:var(--accent)}
+[dir="rtl"] .card__case{font-family:var(--arabic);letter-spacing:0}
+[dir="rtl"] .card__case .ic{transform:scaleX(-1)}
+
+/* services strip in the about section */
+.services{
+  display:grid;gap:clamp(14px,2vw,22px);margin:clamp(24px,3.4vw,34px) 0 0;
+  padding-block-start:clamp(18px,2.6vw,26px);border-block-start:1px solid var(--border);
+}
+.services h3{margin:0 0 6px;font-family:var(--display);font-size:var(--fs-md);font-weight:600}
+.services p{margin:0;color:var(--text-muted);font-size:var(--fs-sm);line-height:1.55;max-width:34ch}
+@media(min-width:760px){.services{grid-template-columns:repeat(3,1fr)}}
+[dir="rtl"] .services h3{font-family:var(--arabic)}
+[dir="rtl"] .services p{font-family:var(--arabic);line-height:var(--lh-ar-body)}
