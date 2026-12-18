@@ -521,3 +521,47 @@ html.motion .lightbox.is-open .lightbox__nav{transform:none;opacity:1}
   html.motion .card,html.motion .card.is-in{opacity:1;transform:none}
   html.motion .lightbox,html.motion .lightbox__fig,html.motion .lightbox__bar,html.motion .lightbox__nav{opacity:1;transform:none}
 }
+
+/* ── polish: sticky filters, progress, ticker, numerals ── */
+html.motion .toolbar{
+  position:sticky;top:var(--head-h,60px);z-index:45;
+  padding-block:10px clamp(12px,1.8vw,18px);
+  background:linear-gradient(180deg,rgba(7,8,9,.94),rgba(7,8,9,.74));
+  -webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);
+  border-block-end:1px solid transparent;
+  transition:border-color .3s var(--ease);
+}
+html.motion .toolbar.is-stuck{border-block-end-color:var(--line)}
+html.motion #work{scroll-margin-top:calc(var(--head-h,60px) + 64px)}
+
+.progress{position:fixed;inset-inline:0;top:0;height:2px;z-index:120;pointer-events:none}
+.progress i{
+  display:block;height:100%;width:100%;
+  background:linear-gradient(90deg,rgba(0,229,242,0),var(--cyan));
+  transform:scaleX(0);transform-origin:0 50%;
+  transition:transform .12s linear;
+}
+[dir="rtl"] .progress i{transform-origin:100% 50%}
+
+html.motion .strip{overflow:hidden}
+html.motion .strip__list.is-marquee{
+  flex-wrap:nowrap;width:max-content;
+  animation:stripMove 76s linear infinite;
+}
+html.motion .strip__list.is-marquee:hover{animation-play-state:paused}
+@keyframes stripMove{
+  from{transform:translate3d(0,0,0)}
+  to{transform:translate3d(-50%,0,0)}
+}
+[dir="rtl"] html.motion .strip__list.is-marquee{animation-direction:reverse}
+@media(max-width:899px){
+  html.motion .strip__list.is-marquee{animation:none;flex-wrap:wrap;width:auto}
+}
+
+.stat dd,.stats dd,.lightbox__count{font-variant-numeric:tabular-nums}
+
+@media(prefers-reduced-motion:reduce){
+  html.motion .toolbar{position:static}
+  .progress{display:none}
+  html.motion .strip__list.is-marquee{animation:none;flex-wrap:wrap;width:auto}
+}
