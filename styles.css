@@ -790,7 +790,8 @@ html.motion .strip__list.is-marquee:hover{animation-play-state:paused}
 .case__step-n{font-family:var(--display);font-weight:600;font-size:var(--fs-md)}
 .case__step--next{align-items:flex-end;text-align:end}
 .case__back{margin:clamp(18px,2.6vw,26px) 0 0}
-@media(min-width:760px){.case__body{grid-template-columns:repeat(3,1fr)}}
+@media(min-width:760px){.case__body{grid-template-columns:repeat(3,1fr)}
+.case__body--two{grid-template-columns:minmax(0,1.6fr) minmax(0,1fr)}}
 
 /* card → case link, sits under the piece title */
 .card__case{
