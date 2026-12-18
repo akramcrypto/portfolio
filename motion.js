@@ -56,7 +56,7 @@ export function createMotion(ctx) {
   if (!reduceMQ.matches && 'IntersectionObserver' in window) {
     rootEl.classList.add('motion');
 
-    var staggerGroups = ['.stats .stat', '.hero__actions > *', '.strip__list > li', '.facts > div', '.chips .chip'];
+    var staggerGroups = ['.stats .stat', '.hero__actions > *', '.strip__list > li', '.facts > div'];
     staggerGroups.forEach(function (sel) {
       $$(sel).forEach(function (el, i) {
         if (!el.hasAttribute('data-reveal')) el.setAttribute('data-reveal', '');
