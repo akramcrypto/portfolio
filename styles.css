@@ -824,6 +824,20 @@ html.motion .strip__list.is-marquee:hover{animation-play-state:paused}
 [dir="rtl"] .services h3{font-family:var(--arabic)}
 [dir="rtl"] .services p{font-family:var(--arabic);line-height:var(--lh-ar-body)}
 
+/* ── 3d icon family ────────────────────────────────────── */
+.ic3{display:block;width:100%;height:100%;overflow:visible}
+.svc__ic{
+  display:inline-flex;width:clamp(46px,5.4vw,56px);height:clamp(46px,5.4vw,56px);
+  margin-block-end:clamp(12px,1.7vw,16px);
+  transition:transform var(--dur-2) var(--ease);
+}
+.svc:hover .svc__ic{transform:translateY(-2px)}
+.empty{display:grid;justify-items:center;gap:clamp(10px,1.4vw,14px)}
+.empty__ic{display:block;width:clamp(40px,5vw,48px);height:clamp(40px,5vw,48px);opacity:.9}
+.empty__t{margin:0}
+.band__ic{display:inline-flex;width:clamp(26px,3vw,30px);height:clamp(26px,3vw,30px);margin-inline-end:.18em}
+@media(prefers-reduced-motion:reduce){.svc:hover .svc__ic{transform:none}}
+
 /* case pages in Arabic */
 [dir="rtl"] .case__h1{font-family:var(--arabic);line-height:var(--lh-ar-display);letter-spacing:0}
 [dir="rtl"] .case__eyebrow,[dir="rtl"] .case__meta dt,[dir="rtl"] .case__step .micro{font-family:var(--arabic);letter-spacing:0}
