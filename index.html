@@ -8,10 +8,10 @@
 <meta name="theme-color" content="#070809">
 <link rel="canonical" href="https://akramcrypto.github.io/portfolio/">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="preload" href="assets/fonts/inter-tight-var.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="assets/fonts/instrument-serif-400.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="assets/fonts/noto-sans-arabic.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="styles.css?v=20">
+<link rel="preload" href="assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/instrument-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/noto-arabic-subset.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css?v=21">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Akram LM">
 <meta property="og:url" content="https://akramcrypto.github.io/portfolio/">
@@ -30,6 +30,20 @@
 </head>
 <body>
 
+<svg class="sprite" aria-hidden="true" focusable="false" width="0" height="0">
+  <defs>
+    <symbol id="i-save" viewBox="0 0 24 24"><path d="M6.75 3.75h10.5a1 1 0 0 1 1 1v15.5l-6.25-4.1-6.25 4.1V4.75a1 1 0 0 1 1-1Z"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.25"/><path d="M15.6 15.6 20 20"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+    <symbol id="i-arrow-down" viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"/></symbol>
+    <symbol id="i-arrow-up" viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6"/></symbol>
+    <symbol id="i-arrow-left" viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></symbol>
+    <symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M8 16 16 8M9.5 8H16v6.5"/></symbol>
+    <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="4.5"/><circle cx="12" cy="12" r="3.6"/><path d="M16.6 7.4h.01"/></symbol>
+  </defs>
+</svg>
+
 <header class="nav" id="nav">
   <a class="brand" href="#top">AKRAM LM<span class="brand__dot">.</span></a>
   <nav class="nav__links" aria-label="Sections">
@@ -44,7 +58,7 @@
       <button type="button" data-lang="ar" aria-pressed="false">ع</button>
     </div>
     <button class="saved-btn" type="button" id="saved-toggle" aria-pressed="false" data-i18n-aria="nav.saved">
-      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.5 3.5h11a1 1 0 0 1 1 1v16l-6.5-4.2L5.5 20.5v-16a1 1 0 0 1 1-1Z"/></svg>
+      <svg class="ic ic--xs" aria-hidden="true" focusable="false"><use href="#i-save"/></svg>
       <span id="saved-count">0</span>
     </button>
     <a class="btn btn--ghost btn--sm nav__cta" href="#contact" data-i18n="nav.cta">Get in touch</a>
@@ -62,8 +76,8 @@
       </h1>
       <p class="hero__lede" data-i18n="hero.lede">Product ads, campaign visuals, carousels and interface work. Each piece is directed, typeset and lit by hand, then finished in one accent colour.</p>
       <div class="hero__actions">
-        <a class="btn btn--primary" href="#work"><span data-i18n="hero.cta1">See the work</span><span class="btn__ar" aria-hidden="true">↓</span></a>
-        <a class="btn btn--ghost" href="https://instagram.com/_ak4lm" target="_blank" rel="noopener" data-i18n="hero.cta2">DM on Instagram</a>
+        <a class="btn btn--primary" href="#work"><span data-i18n="hero.cta1">See the work</span><svg class="ic btn__ic" aria-hidden="true" focusable="false"><use href="#i-arrow-down"/></svg></a>
+        <a class="btn btn--ghost" href="https://instagram.com/_ak4lm" target="_blank" rel="noopener"><svg class="ic btn__ic" aria-hidden="true" focusable="false"><use href="#i-instagram"/></svg><span data-i18n="hero.cta2">DM on Instagram</span></a>
       </div>
       <dl class="stats">
         <div class="stat"><dt class="micro" data-i18n="stats.pieces">Pieces</dt><dd>45</dd></div>
@@ -110,9 +124,9 @@
         <button class="chip" type="button" data-filter="saved" data-i18n="cat.saved" aria-pressed="false">Saved<span class="chip__n" data-count-for="saved"></span></button>
       </div>
       <div class="search">
-        <svg class="search__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
+        <svg class="ic search__icon" aria-hidden="true" focusable="false"><use href="#i-search"/></svg>
         <input id="q" type="search" data-i18n-placeholder="work.search" placeholder="Search the work" autocomplete="off" aria-label="Search the work" data-i18n-aria="work.search">
-        <button class="search__clear" id="q-clear" type="button" aria-label="Clear search" data-i18n-aria="work.clear" hidden>×</button>
+        <button class="search__clear" id="q-clear" type="button" aria-label="Clear search" data-i18n-aria="work.clear" hidden><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-close"/></svg></button>
       </div>
     </div>
 
@@ -125,7 +139,7 @@
                data-alt-en="Sony WH-XM6 launch ad: bilingual headline, four feature chips and a cyan-rimmed headphone render." data-alt-fr="Annonce Sony WH-XM6 : titre bilingue, quatre fiches techniques et un casque cerclé de cyan." data-alt-ar="إعلان سوني WH-XM6: عنوان بلغتين، أربع بطاقات مواصفات، وسماعة بإطار سماوي."
                loading="eager" decoding="async">
           <button class="card__save" type="button" aria-pressed="false" data-i18n-aria="card.save">
-            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.5 3.5h11a1 1 0 0 1 1 1v16l-6.5-4.2L5.5 20.5v-16a1 1 0 0 1 1-1Z"/></svg>
+            <svg class="ic ic--xs" aria-hidden="true" focusable="false"><use href="#i-save"/></svg>
           </button>
         </div>
         <button class="card__open" type="button" aria-label="Sony WH-XM6">
@@ -141,7 +155,7 @@
                data-alt-en="iPhone 17 Pro ad with a violet light ring and a feature list." data-alt-fr="Annonce iPhone 17 Pro avec anneau de lumière violet et liste de caractéristiques." data-alt-ar="إعلان آيفون 17 برو بحلقة ضوء بنفسجية وقائمة مواصفات."
                loading="eager" decoding="async">
           <button class="card__save" type="button" aria-pressed="false" data-i18n-aria="card.save">
-            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.5 3.5h11a1 1 0 0 1 1 1v16l-6.5-4.2L5.5 20.5v-16a1 1 0 0 1 1-1Z"/></svg>
+            <svg class="ic ic--xs" aria-hidden="true" focusable="false"><use href="#i-save"/></svg>
           </button>
         </div>
         <button class="card__open" type="button" aria-label="iPhone 17 Pro">
@@ -157,7 +171,7 @@
                data-alt-en="Apple Watch Ultra 2 ad with titanium case and orange accent." data-alt-fr="Annonce Apple Watch Ultra 2, boîtier titane et accent orange." data-alt-ar="إعلان آبل ووتش ألترا 2 بهيكل تيتانيوم ولمسة برتقالية."
                loading="eager" decoding="async">
           <button class="card__save" type="button" aria-pressed="false" data-i18n-aria="card.save">
-            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.5 3.5h11a1 1 0 0 1 1 1v16l-6.5-4.2L5.5 20.5v-16a1 1 0 0 1 1-1Z"/></svg>
+            <svg class="ic ic--xs" aria-hidden="true" focusable="false"><use href="#i-save"/></svg>
           </button>
         </div>
         <button class="card__open" type="button" aria-label="Apple Watch Ultra 2">
@@ -173,7 +187,7 @@
                data-alt-en="Google Pixel 9 Pro ad with a warm light ring and an Arabic headline." data-alt-fr="Annonce Google Pixel 9 Pro, anneau de lumière chaud et titre en arabe." data-alt-ar="إعلان جوجل بيكسل 9 برو بحلقة ضوء دافئة وعنوان عربي."
                loading="lazy" decoding="async">
           <button class="card__save" type="button" aria-pressed="false" data-i18n-aria="card.save">
-            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.5 3.5h11a1 1 0 0 1 1 1v16l-6.5-4.2L5.5 20.5v-16a1 1 0 0 1 1-1Z"/></svg>
+            <svg class="ic ic--xs" aria-hidden="true" focusable="false"><use href="#i-save"/></svg>
           </button>
         </div>
         <button class="card__open" type="button" aria-label="Pixel 9 Pro">
@@ -189,7 +203,7 @@
                data-alt-en="Bose QuietComfort Ultra ad on a candlelit surface." data-alt-fr="Annonce Bose QuietComfort Ultra sur un fond éclairé à la bougie." data-alt-ar="إعلان بوز كوايت كومفورت ألترا على سطح بضوء شموع."
                loading="lazy" decoding="async">
           <button class="card__save" type="button" aria-pressed="false" data-i18n-aria="card.save">
-            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.5 3.5h11a1 1 0 0 1 1 1v16l-6.5-4.2L5.5 20.5v-16a1 1 0 0 1 1-1Z"/></svg>
+            <svg class="ic ic--xs" aria-hidden="true" focusable="false"><use href="#i-save"/></svg>
           </button>
         </div>
         <button class="card__open" type="button" aria-label="Bose QuietComfort Ultra">
@@ -205,7 +219,7 @@
                data-alt-en="AirPods Max ad with a floating headphone over a metal plinth." data-alt-fr="Annonce AirPods Max, casque en lévitation au-dessus d&#x27;un socle métallique." data-alt-ar="إعلان إيربودز ماكس بسماعة معلّقة فوق قاعدة معدنية."
                loading="lazy" decoding="async">
           <button class="card__save" type="button" aria-pressed="false" data-i18n-aria="card.save">
-            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.5 3.5h11a1 1 0 0 1 1 1v16l-6.5-4.2L5.5 20.5v-16a1 1 0 0 1 1-1Z"/></svg>
+            <svg class="ic ic--xs" aria-hidden="true" focusable="false"><use href="#i-save"/></svg>
           </button>
         </div>
         <button class="card__open" type="button" aria-label="AirPods Max">
@@ -221,7 +235,7 @@
                data-alt-en="Gaming Series 2026 campaign poster, header reads AKRAM and AI content creator." data-alt-fr="Affiche de campagne Gaming Series 2026, en-tête AKRAM et créateur de contenu IA." data-alt-ar="ملصق حملة سلسلة الألعاب 2026، الترويسة تحمل أكرم وصانع محتوى بالذكاء الاصطناعي."
                loading="lazy" decoding="async">
           <button class="card__save" type="button" aria-pressed="false" data-i18n-aria="card.save">
-            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.5 3.5h11a1 1 0 0 1 1 1v16l-6.5-4.2L5.5 20.5v-16a1 1 0 0 1 1-1Z"/></svg>
+            <svg class="ic ic--xs" aria-hidden="true" focusable="false"><use href="#i-save"/></svg>
           </button>
         </div>
         <button class="card__open" type="button" aria-label="Gaming Series 2026">
@@ -237,7 +251,7 @@
                data-alt-en="Design mistakes carousel slide with an Arabic headline." data-alt-fr="Diapositive du carrousel Erreurs de design, titre en arabe." data-alt-ar="شريحة من كاروسيل أخطاء التصميم بعنوان عربي."
                loading="lazy" decoding="async">
           <button class="card__save" type="button" aria-pressed="false" data-i18n-aria="card.save">
-            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.5 3.5h11a1 1 0 0 1 1 1v16l-6.5-4.2L5.5 20.5v-16a1 1 0 0 1 1-1Z"/></svg>
+            <svg class="ic ic--xs" aria-hidden="true" focusable="false"><use href="#i-save"/></svg>
           </button>
         </div>
         <button class="card__open" type="button" aria-label="Design mistakes">
@@ -253,7 +267,7 @@
                data-alt-en="ASUS ROG Strix G16 ad with a red-lit laptop." data-alt-fr="Annonce ASUS ROG Strix G16, portable éclairé en rouge." data-alt-ar="إعلان ASUS ROG ستركس G16 بحاسوب مضاء بالأحمر."
                loading="lazy" decoding="async">
           <button class="card__save" type="button" aria-pressed="false" data-i18n-aria="card.save">
-            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.5 3.5h11a1 1 0 0 1 1 1v16l-6.5-4.2L5.5 20.5v-16a1 1 0 0 1 1-1Z"/></svg>
+            <svg class="ic ic--xs" aria-hidden="true" focusable="false"><use href="#i-save"/></svg>
           </button>
         </div>
         <button class="card__open" type="button" aria-label="ROG Strix G16">
@@ -269,7 +283,7 @@
                data-alt-en="PlayStation 5 Pro ad with a blue glow behind the console." data-alt-fr="Annonce PlayStation 5 Pro, halo bleu derrière la console." data-alt-ar="إعلان بلايستيشن 5 برو بهالة زرقاء خلف الجهاز."
                loading="lazy" decoding="async">
           <button class="card__save" type="button" aria-pressed="false" data-i18n-aria="card.save">
-            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.5 3.5h11a1 1 0 0 1 1 1v16l-6.5-4.2L5.5 20.5v-16a1 1 0 0 1 1-1Z"/></svg>
+            <svg class="ic ic--xs" aria-hidden="true" focusable="false"><use href="#i-save"/></svg>
           </button>
         </div>
         <button class="card__open" type="button" aria-label="PlayStation 5 Pro">
@@ -285,7 +299,7 @@
                data-alt-en="Nintendo Switch 2 ad on a red and blue split background." data-alt-fr="Annonce Nintendo Switch 2 sur fond rouge et bleu." data-alt-ar="إعلان نينتندو سويتش 2 على خلفية حمراء وزرقاء."
                loading="lazy" decoding="async">
           <button class="card__save" type="button" aria-pressed="false" data-i18n-aria="card.save">
-            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.5 3.5h11a1 1 0 0 1 1 1v16l-6.5-4.2L5.5 20.5v-16a1 1 0 0 1 1-1Z"/></svg>
+            <svg class="ic ic--xs" aria-hidden="true" focusable="false"><use href="#i-save"/></svg>
           </button>
         </div>
         <button class="card__open" type="button" aria-label="Nintendo Switch 2">
@@ -301,7 +315,7 @@
                data-alt-en="Character study of a felt dog with 3D app icons." data-alt-fr="Étude de personnage, chien en feutrine avec icônes d&#x27;applications 3D." data-alt-ar="دراسة شخصية لكلب من اللباد مع أيقونات تطبيقات ثلاثية الأبعاد."
                loading="lazy" decoding="async">
           <button class="card__save" type="button" aria-pressed="false" data-i18n-aria="card.save">
-            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.5 3.5h11a1 1 0 0 1 1 1v16l-6.5-4.2L5.5 20.5v-16a1 1 0 0 1 1-1Z"/></svg>
+            <svg class="ic ic--xs" aria-hidden="true" focusable="false"><use href="#i-save"/></svg>
           </button>
         </div>
         <button class="card__open" type="button" aria-label="Character study">
@@ -317,7 +331,7 @@
                data-alt-en="macOS Statistics ad: an iMac on a bright desk showing the app&#x27;s dashboard, with a Try it free button." data-alt-fr="Annonce macOS Statistics : un iMac sur un bureau clair affichant le tableau de bord de l&#x27;app, avec un bouton Essai gratuit." data-alt-ar="إعلان macOS Statistics: جهاز iMac على مكتب مضيء يعرض لوحة التطبيق مع زر تجربة مجانية."
                loading="lazy" decoding="async">
           <button class="card__save" type="button" aria-pressed="false" data-i18n-aria="card.save">
-            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.5 3.5h11a1 1 0 0 1 1 1v16l-6.5-4.2L5.5 20.5v-16a1 1 0 0 1 1-1Z"/></svg>
+            <svg class="ic ic--xs" aria-hidden="true" focusable="false"><use href="#i-save"/></svg>
           </button>
         </div>
         <button class="card__open" type="button" aria-label="macOS Statistics">
@@ -333,7 +347,7 @@
                data-alt-en="Dell XPS 15 ad: the laptop open at an angle on black with a blue edge light, price and specs listed." data-alt-fr="Annonce Dell XPS 15 : le portable ouvert de biais sur fond noir avec un liseré bleu, prix et caractéristiques." data-alt-ar="إعلان Dell XPS 15: الحاسوب مفتوح بميل على خلفية سوداء بإضاءة زرقاء مع السعر والمواصفات."
                loading="lazy" decoding="async">
           <button class="card__save" type="button" aria-pressed="false" data-i18n-aria="card.save">
-            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.5 3.5h11a1 1 0 0 1 1 1v16l-6.5-4.2L5.5 20.5v-16a1 1 0 0 1 1-1Z"/></svg>
+            <svg class="ic ic--xs" aria-hidden="true" focusable="false"><use href="#i-save"/></svg>
           </button>
         </div>
         <button class="card__open" type="button" aria-label="Dell XPS 15">
@@ -349,7 +363,7 @@
                data-alt-en="MacBook Pro M3 ad: the laptop inside a glowing blue ring on black, with chip, memory and storage specs." data-alt-fr="Annonce MacBook Pro M3 : le portable dans un anneau bleu lumineux sur fond noir, avec puce, mémoire et stockage." data-alt-ar="إعلان MacBook Pro M3: الحاسوب داخل حلقة زرقاء متوهجة على أسود مع مواصفات المعالج والذاكرة والتخزين."
                loading="lazy" decoding="async">
           <button class="card__save" type="button" aria-pressed="false" data-i18n-aria="card.save">
-            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.5 3.5h11a1 1 0 0 1 1 1v16l-6.5-4.2L5.5 20.5v-16a1 1 0 0 1 1-1Z"/></svg>
+            <svg class="ic ic--xs" aria-hidden="true" focusable="false"><use href="#i-save"/></svg>
           </button>
         </div>
         <button class="card__open" type="button" aria-label="MacBook Pro M3">
@@ -365,7 +379,7 @@
                data-alt-en="Jeep Grand Cherokee ad: the SUV under an oversized JEEP wordmark on a grey grid, with a barcode." data-alt-fr="Annonce Jeep Grand Cherokee : le SUV sous un JEEP géant sur grille grise, avec code-barres." data-alt-ar="إعلان جيب غراند شيروكي: السيارة تحت كلمة JEEP العملاقة على شبكة رمادية مع باركود."
                loading="lazy" decoding="async">
           <button class="card__save" type="button" aria-pressed="false" data-i18n-aria="card.save">
-            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.5 3.5h11a1 1 0 0 1 1 1v16l-6.5-4.2L5.5 20.5v-16a1 1 0 0 1 1-1Z"/></svg>
+            <svg class="ic ic--xs" aria-hidden="true" focusable="false"><use href="#i-save"/></svg>
           </button>
         </div>
         <button class="card__open" type="button" aria-label="Jeep Grand Cherokee">
@@ -381,7 +395,7 @@
                data-alt-en="Black glossy 3D mascot dog on a green pixel grid, ringed by Figma, Instagram, Photoshop and Genspark icons." data-alt-fr="Mascotte 3D noire et brillante sur grille de pixels verte, entourée d&#x27;icônes Figma, Instagram, Photoshop et Genspark." data-alt-ar="تميمة ثلاثية الأبعاد سوداء لامعة على شبكة بكسل خضراء تحيط بها أيقونات Figma وInstagram وPhotoshop وGenspark."
                loading="lazy" decoding="async">
           <button class="card__save" type="button" aria-pressed="false" data-i18n-aria="card.save">
-            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.5 3.5h11a1 1 0 0 1 1 1v16l-6.5-4.2L5.5 20.5v-16a1 1 0 0 1 1-1Z"/></svg>
+            <svg class="ic ic--xs" aria-hidden="true" focusable="false"><use href="#i-save"/></svg>
           </button>
         </div>
         <button class="card__open" type="button" aria-label="Character study II">
@@ -397,7 +411,7 @@
                data-alt-en="Space Akram wordmark: a blue geometric S mark beside heavy black type on a lilac gradient." data-alt-fr="Logo Space Akram : un S géométrique bleu à côté d&#x27;un lettrage noir massif sur dégradé lilas." data-alt-ar="شعار Space Akram: حرف S هندسي أزرق بجانب حروف سوداء ثقيلة على تدرّج بنفسجي."
                loading="lazy" decoding="async">
           <button class="card__save" type="button" aria-pressed="false" data-i18n-aria="card.save">
-            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.5 3.5h11a1 1 0 0 1 1 1v16l-6.5-4.2L5.5 20.5v-16a1 1 0 0 1 1-1Z"/></svg>
+            <svg class="ic ic--xs" aria-hidden="true" focusable="false"><use href="#i-save"/></svg>
           </button>
         </div>
         <button class="card__open" type="button" aria-label="Space Akram">
@@ -413,7 +427,7 @@
                data-alt-en="Cole Palmer graphic: a black and white portrait behind a running shot, on a halftone dot field with a barcode." data-alt-fr="Graphique Cole Palmer : portrait noir et blanc derrière une course, sur trame de points avec code-barres." data-alt-ar="تصميم كول بالمر: صورة بالأبيض والأسود خلف لقطة جري على حقل نقاط مع باركود."
                loading="lazy" decoding="async">
           <button class="card__save" type="button" aria-pressed="false" data-i18n-aria="card.save">
-            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.5 3.5h11a1 1 0 0 1 1 1v16l-6.5-4.2L5.5 20.5v-16a1 1 0 0 1 1-1Z"/></svg>
+            <svg class="ic ic--xs" aria-hidden="true" focusable="false"><use href="#i-save"/></svg>
           </button>
         </div>
         <button class="card__open" type="button" aria-label="Cole Palmer">
@@ -429,7 +443,7 @@
                data-alt-en="Framed January poster: crimson MiG 31 lettering over a starfield, the jet climbing above cloud." data-alt-fr="Affiche janvier encadrée : lettrage MiG 31 rouge sur ciel étoilé, l'avion au-dessus des nuages." data-alt-ar="ملصق يناير مؤطّر: حروف MiG 31 القرمزية فوق سماء نجمية والطائرة تحلّق فوق السحاب."
                loading="lazy" decoding="async">
           <button class="card__save" type="button" aria-pressed="false" data-i18n-aria="card.save">
-            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.5 3.5h11a1 1 0 0 1 1 1v16l-6.5-4.2L5.5 20.5v-16a1 1 0 0 1 1-1Z"/></svg>
+            <svg class="ic ic--xs" aria-hidden="true" focusable="false"><use href="#i-save"/></svg>
           </button>
         </div>
         <button class="card__open" type="button" aria-label="MiG-31 Foxhound">
@@ -445,7 +459,7 @@
                data-alt-en="Framed February poster: oversized WARTHOG type, an A-10 over a smoking town, two soldiers waving it in." data-alt-fr="Affiche février encadrée : mot WARTHOG géant, un A-10 au-dessus d'une ville en fumée, deux soldats qui le guident." data-alt-ar="ملصق فبراير مؤطّر: كلمة WARTHOG ضخمة وطائرة A-10 فوق مدينة تتصاعد منها الأدخنة وجنديان يلوّحان لها."
                loading="lazy" decoding="async">
           <button class="card__save" type="button" aria-pressed="false" data-i18n-aria="card.save">
-            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.5 3.5h11a1 1 0 0 1 1 1v16l-6.5-4.2L5.5 20.5v-16a1 1 0 0 1 1-1Z"/></svg>
+            <svg class="ic ic--xs" aria-hidden="true" focusable="false"><use href="#i-save"/></svg>
           </button>
         </div>
         <button class="card__open" type="button" aria-label="A-10 Warthog">
@@ -461,7 +475,7 @@
                data-alt-en="Risograph-style F-2 Viper Zero poster: teal jet over pink blossom." data-alt-fr="Affiche F-2 Viper Zero façon risographie : avion turquoise sur cerisiers roses." data-alt-ar="ملصق F-2 فايبر زيرو بأسلوب الطباعة الحبرية: طائرة فيروزية فوق أزهار الكرز."
                loading="lazy" decoding="async">
           <button class="card__save" type="button" aria-pressed="false" data-i18n-aria="card.save">
-            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.5 3.5h11a1 1 0 0 1 1 1v16l-6.5-4.2L5.5 20.5v-16a1 1 0 0 1 1-1Z"/></svg>
+            <svg class="ic ic--xs" aria-hidden="true" focusable="false"><use href="#i-save"/></svg>
           </button>
         </div>
         <button class="card__open" type="button" aria-label="F-2 Viper Zero">
@@ -477,7 +491,7 @@
                data-alt-en="F-111 Aardvark poster: jet releasing bombs over smoke, heavy display type." data-alt-fr="Affiche F-111 Aardvark : avion larguant des bombes dans la fumée, titre massif." data-alt-ar="ملصق F-111 آردفارك: طائرة تقصف فوق الدخان بعنوان ثقيل."
                loading="lazy" decoding="async">
           <button class="card__save" type="button" aria-pressed="false" data-i18n-aria="card.save">
-            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.5 3.5h11a1 1 0 0 1 1 1v16l-6.5-4.2L5.5 20.5v-16a1 1 0 0 1 1-1Z"/></svg>
+            <svg class="ic ic--xs" aria-hidden="true" focusable="false"><use href="#i-save"/></svg>
           </button>
         </div>
         <button class="card__open" type="button" aria-label="F-111 Aardvark">
@@ -493,7 +507,7 @@
                data-alt-en="Su-35 Flanker-E poster: jet climbing through a dark sky in red display type." data-alt-fr="Affiche Su-35 Flanker-E : avion grimpant dans un ciel sombre, titre rouge." data-alt-ar="ملصق Su-35 فلانكر-إي: طائرة تصعد في سماء داكنة بعنوان أحمر."
                loading="lazy" decoding="async">
           <button class="card__save" type="button" aria-pressed="false" data-i18n-aria="card.save">
-            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.5 3.5h11a1 1 0 0 1 1 1v16l-6.5-4.2L5.5 20.5v-16a1 1 0 0 1 1-1Z"/></svg>
+            <svg class="ic ic--xs" aria-hidden="true" focusable="false"><use href="#i-save"/></svg>
           </button>
         </div>
         <button class="card__open" type="button" aria-label="Su-35 Flanker-E">
@@ -509,7 +523,7 @@
                data-alt-en="B-1 Lancer poster: bomber over desert with THE BONE set in tall compressed type." data-alt-fr="Affiche B-1 Lancer : bombardier au-dessus du désert, THE BONE en caractères comprimés." data-alt-ar="ملصق B-1 لانسر: قاذفة فوق الصحراء بعنوان مضغوط طويل."
                loading="lazy" decoding="async">
           <button class="card__save" type="button" aria-pressed="false" data-i18n-aria="card.save">
-            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.5 3.5h11a1 1 0 0 1 1 1v16l-6.5-4.2L5.5 20.5v-16a1 1 0 0 1 1-1Z"/></svg>
+            <svg class="ic ic--xs" aria-hidden="true" focusable="false"><use href="#i-save"/></svg>
           </button>
         </div>
         <button class="card__open" type="button" aria-label="B-1 Lancer">
@@ -525,7 +539,7 @@
                data-alt-en="Mirage 2000 poster: jet banking through clouds with a script headline." data-alt-fr="Affiche Mirage 2000 : avion en virage dans les nuages, titre manuscrit." data-alt-ar="ملصق ميراج 2000: طائرة تميل بين الغيوم بعنوان بخط اليد."
                loading="lazy" decoding="async">
           <button class="card__save" type="button" aria-pressed="false" data-i18n-aria="card.save">
-            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.5 3.5h11a1 1 0 0 1 1 1v16l-6.5-4.2L5.5 20.5v-16a1 1 0 0 1 1-1Z"/></svg>
+            <svg class="ic ic--xs" aria-hidden="true" focusable="false"><use href="#i-save"/></svg>
           </button>
         </div>
         <button class="card__open" type="button" aria-label="Mirage 2000">
@@ -541,7 +555,7 @@
                data-alt-en="Su-47 Berkut poster: forward-swept wing jet on blue with orange type." data-alt-fr="Affiche Su-47 Berkut : aile en flèche inversée sur fond bleu, titre orange." data-alt-ar="ملصق Su-47 بيركوت: جناح معكوس على أزرق بعنوان برتقالي."
                loading="lazy" decoding="async">
           <button class="card__save" type="button" aria-pressed="false" data-i18n-aria="card.save">
-            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.5 3.5h11a1 1 0 0 1 1 1v16l-6.5-4.2L5.5 20.5v-16a1 1 0 0 1 1-1Z"/></svg>
+            <svg class="ic ic--xs" aria-hidden="true" focusable="false"><use href="#i-save"/></svg>
           </button>
         </div>
         <button class="card__open" type="button" aria-label="Su-47 Berkut">
@@ -557,7 +571,7 @@
                data-alt-en="Saab Viggen poster: fighter above a matching blue Saab 9-3." data-alt-fr="Affiche Saab Viggen : chasseur au-dessus d'une Saab 9-3 bleue assortie." data-alt-ar="ملصق ساب فيغين: مقاتلة فوق سيارة ساب 9-3 زرقاء."
                loading="lazy" decoding="async">
           <button class="card__save" type="button" aria-pressed="false" data-i18n-aria="card.save">
-            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.5 3.5h11a1 1 0 0 1 1 1v16l-6.5-4.2L5.5 20.5v-16a1 1 0 0 1 1-1Z"/></svg>
+            <svg class="ic ic--xs" aria-hidden="true" focusable="false"><use href="#i-save"/></svg>
           </button>
         </div>
         <button class="card__open" type="button" aria-label="Viggen">
@@ -573,7 +587,7 @@
                data-alt-en="YF-23 poster: stealth fighter on black with technical annotations." data-alt-fr="Affiche YF-23 : chasseur furtif sur fond noir avec annotations techniques." data-alt-ar="ملصق YF-23: مقاتلة شبحية على أسود مع ملاحظات تقنية."
                loading="lazy" decoding="async">
           <button class="card__save" type="button" aria-pressed="false" data-i18n-aria="card.save">
-            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.5 3.5h11a1 1 0 0 1 1 1v16l-6.5-4.2L5.5 20.5v-16a1 1 0 0 1 1-1Z"/></svg>
+            <svg class="ic ic--xs" aria-hidden="true" focusable="false"><use href="#i-save"/></svg>
           </button>
         </div>
         <button class="card__open" type="button" aria-label="YF-23">
@@ -589,7 +603,7 @@
                data-alt-en="F-14 Tomcat poster: deck crew launching the jet, FIRST UP in compressed type." data-alt-fr="Affiche F-14 Tomcat : équipe de pont lançant l'avion, FIRST UP en caractères comprimés." data-alt-ar="ملصق F-14 تومكات: طاقم السطح يطلق الطائرة بعنوان مضغوط."
                loading="lazy" decoding="async">
           <button class="card__save" type="button" aria-pressed="false" data-i18n-aria="card.save">
-            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.5 3.5h11a1 1 0 0 1 1 1v16l-6.5-4.2L5.5 20.5v-16a1 1 0 0 1 1-1Z"/></svg>
+            <svg class="ic ic--xs" aria-hidden="true" focusable="false"><use href="#i-save"/></svg>
           </button>
         </div>
         <button class="card__open" type="button" aria-label="F-14 First Up">
@@ -605,7 +619,7 @@
                data-alt-en="Saab J 35 Draken poster: fighter over an aurora with white display type." data-alt-fr="Affiche Saab J 35 Draken : avion au-dessus d'une aurore, titre blanc." data-alt-ar="ملصق ساب J 35 دراكن: طائرة فوق شفق قطبي بعنوان أبيض."
                loading="lazy" decoding="async">
           <button class="card__save" type="button" aria-pressed="false" data-i18n-aria="card.save">
-            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.5 3.5h11a1 1 0 0 1 1 1v16l-6.5-4.2L5.5 20.5v-16a1 1 0 0 1 1-1Z"/></svg>
+            <svg class="ic ic--xs" aria-hidden="true" focusable="false"><use href="#i-save"/></svg>
           </button>
         </div>
         <button class="card__open" type="button" aria-label="J 35 Draken">
@@ -621,7 +635,7 @@
                data-alt-en="Framed January–February poster: rust-red T-90M over a faint BREAKTHROUGH, the tank on a muddy track under blue sky." data-alt-fr="Affiche janvier–février encadrée : T-90M rouge rouille sur BREAKTHROUGH estompé, char sur piste boueuse sous ciel bleu." data-alt-ar="ملصق يناير–فبراير مؤطّر: T-90M بلون الصدأ فوق كلمة BREAKTHROUGH باهتة، والدبابة على طريق موحل تحت سماء زرقاء."
                loading="lazy" decoding="async">
           <button class="card__save" type="button" aria-pressed="false" data-i18n-aria="card.save">
-            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.5 3.5h11a1 1 0 0 1 1 1v16l-6.5-4.2L5.5 20.5v-16a1 1 0 0 1 1-1Z"/></svg>
+            <svg class="ic ic--xs" aria-hidden="true" focusable="false"><use href="#i-save"/></svg>
           </button>
         </div>
         <button class="card__open" type="button" aria-label="T-90M Breakthrough">
@@ -637,7 +651,7 @@
                data-alt-en="Framed March–April poster: red LECLERC display type above a camouflaged tank in a misty forest clearing." data-alt-fr="Affiche mars–avril encadrée : LECLERC en rouge au-dessus d'un char camouflé dans une clairière brumeuse." data-alt-ar="ملصق مارس–أبريل مؤطّر: كلمة LECLERC الحمراء فوق دبابة مموّهة في فسحة غابة ضبابية."
                loading="lazy" decoding="async">
           <button class="card__save" type="button" aria-pressed="false" data-i18n-aria="card.save">
-            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.5 3.5h11a1 1 0 0 1 1 1v16l-6.5-4.2L5.5 20.5v-16a1 1 0 0 1 1-1Z"/></svg>
+            <svg class="ic ic--xs" aria-hidden="true" focusable="false"><use href="#i-save"/></svg>
           </button>
         </div>
         <button class="card__open" type="button" aria-label="Leclerc">
@@ -653,7 +667,7 @@
                data-alt-en="Framed May–June poster: monochrome Challenger II Black Night on wet reflective ground under a Union flag mark." data-alt-fr="Affiche mai–juin encadrée : Challenger II Black Night monochrome sur sol mouillé réfléchissant, drapeau britannique en tête." data-alt-ar="ملصق مايو–يونيو مؤطّر: تشالنجر II بلاك نايت بلونين رماديين على أرض مبلّلة عاكسة تحت علم بريطاني."
                loading="lazy" decoding="async">
           <button class="card__save" type="button" aria-pressed="false" data-i18n-aria="card.save">
-            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.5 3.5h11a1 1 0 0 1 1 1v16l-6.5-4.2L5.5 20.5v-16a1 1 0 0 1 1-1Z"/></svg>
+            <svg class="ic ic--xs" aria-hidden="true" focusable="false"><use href="#i-save"/></svg>
           </button>
         </div>
         <button class="card__open" type="button" aria-label="Challenger II Black Night">
@@ -669,7 +683,7 @@
                data-alt-en="Framed July–August poster: black TYPE 10 with Japanese type, the tank on grass with Mount Fuji and cherry blossom behind." data-alt-fr="Affiche juillet–août encadrée : TYPE 10 noir et caractères japonais, char sur pelouse avec le mont Fuji et des cerisiers." data-alt-ar="ملصق يوليو–أغسطس مؤطّر: TYPE 10 بالأسود مع حروف يابانية، والدبابة على العشب أمام جبل فوجي وأزهار الكرز."
                loading="lazy" decoding="async">
           <button class="card__save" type="button" aria-pressed="false" data-i18n-aria="card.save">
-            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.5 3.5h11a1 1 0 0 1 1 1v16l-6.5-4.2L5.5 20.5v-16a1 1 0 0 1 1-1Z"/></svg>
+            <svg class="ic ic--xs" aria-hidden="true" focusable="false"><use href="#i-save"/></svg>
           </button>
         </div>
         <button class="card__open" type="button" aria-label="Type 10">
@@ -685,7 +699,7 @@
                data-alt-en="Framed September poster: tall pale-blue ABRAMS type over a desert-tan M1A2 on a dusty road." data-alt-fr="Affiche septembre encadrée : ABRAMS en bleu pâle étiré au-dessus d'un M1A2 sable sur piste poussiéreuse." data-alt-ar="ملصق سبتمبر مؤطّر: كلمة ABRAMS الطويلة بلون أزرق باهت فوق M1A2 رملي على طريق مغبر."
                loading="lazy" decoding="async">
           <button class="card__save" type="button" aria-pressed="false" data-i18n-aria="card.save">
-            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.5 3.5h11a1 1 0 0 1 1 1v16l-6.5-4.2L5.5 20.5v-16a1 1 0 0 1 1-1Z"/></svg>
+            <svg class="ic ic--xs" aria-hidden="true" focusable="false"><use href="#i-save"/></svg>
           </button>
         </div>
         <button class="card__open" type="button" aria-label="M1A2 Abrams">
@@ -701,7 +715,7 @@
                data-alt-en="Framed October poster: distressed silver OPLOT type, the T-84 mirrored in dark water below." data-alt-fr="Affiche octobre encadrée : OPLOT argent griffé, le T-84 reflété dans une eau sombre." data-alt-ar="ملصق أكتوبر مؤطّر: كلمة OPLOT الفضية المتآكلة والدبابة T-84 تنعكس في ماء داكن."
                loading="lazy" decoding="async">
           <button class="card__save" type="button" aria-pressed="false" data-i18n-aria="card.save">
-            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.5 3.5h11a1 1 0 0 1 1 1v16l-6.5-4.2L5.5 20.5v-16a1 1 0 0 1 1-1Z"/></svg>
+            <svg class="ic ic--xs" aria-hidden="true" focusable="false"><use href="#i-save"/></svg>
           </button>
         </div>
         <button class="card__open" type="button" aria-label="T-84 Oplot">
@@ -717,7 +731,7 @@
                data-alt-en="Framed November–December poster: red-lit Leopard 2A7V head-on in the dark, LEOPARD 2A7V in grey above." data-alt-fr="Affiche novembre–décembre encadrée : Leopard 2A7V éclairé de rouge, de face dans le noir." data-alt-ar="ملصق نوفمبر–ديسمبر مؤطّر: ليوبارد 2A7V مضاء بالأحمر من الأمام في العتمة."
                loading="lazy" decoding="async">
           <button class="card__save" type="button" aria-pressed="false" data-i18n-aria="card.save">
-            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.5 3.5h11a1 1 0 0 1 1 1v16l-6.5-4.2L5.5 20.5v-16a1 1 0 0 1 1-1Z"/></svg>
+            <svg class="ic ic--xs" aria-hidden="true" focusable="false"><use href="#i-save"/></svg>
           </button>
         </div>
         <button class="card__open" type="button" aria-label="Leopard 2A7V">
@@ -733,7 +747,7 @@
                data-alt-en="December poster, second calendar: CONCORDE across the top, the jet in a total eclipse over a navy field, three inset panels." data-alt-fr="Affiche de décembre, second calendrier : CONCORDE en haut, l&#x27;avion dans une éclipse totale sur fond marine, trois vignettes." data-alt-ar="ملصق ديسمبر من التقويم الثاني: كلمة CONCORDE في الأعلى والطائرة في كسوف كلي على خلفية كحلية مع ثلاث لوحات."
                loading="lazy" decoding="async">
           <button class="card__save" type="button" aria-pressed="false" data-i18n-aria="card.save">
-            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.5 3.5h11a1 1 0 0 1 1 1v16l-6.5-4.2L5.5 20.5v-16a1 1 0 0 1 1-1Z"/></svg>
+            <svg class="ic ic--xs" aria-hidden="true" focusable="false"><use href="#i-save"/></svg>
           </button>
         </div>
         <button class="card__open" type="button" aria-label="Concorde · December">
@@ -749,7 +763,7 @@
                data-alt-en="October poster, second calendar: oversized F-22 in white over a red-lit Raptor, AIR SUPERIORITY REDEFINED along the base." data-alt-fr="Affiche d&#x27;octobre, second calendrier : F-22 géant en blanc sur un Raptor éclairé de rouge, AIR SUPERIORITY REDEFINED en bas." data-alt-ar="ملصق أكتوبر من التقويم الثاني: حروف F-22 بيضاء كبيرة فوق رابتور مضاء بالأحمر وعبارة AIR SUPERIORITY REDEFINED أسفل."
                loading="lazy" decoding="async">
           <button class="card__save" type="button" aria-pressed="false" data-i18n-aria="card.save">
-            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.5 3.5h11a1 1 0 0 1 1 1v16l-6.5-4.2L5.5 20.5v-16a1 1 0 0 1 1-1Z"/></svg>
+            <svg class="ic ic--xs" aria-hidden="true" focusable="false"><use href="#i-save"/></svg>
           </button>
         </div>
         <button class="card__open" type="button" aria-label="F-22 Raptor · October">
@@ -765,7 +779,7 @@
                data-alt-en="September poster, second calendar: the B-2 Spirit silhouette under a green moon, B-2 SPIRIT set top right." data-alt-fr="Affiche de septembre, second calendrier : la silhouette du B-2 Spirit sous une lune verte, B-2 SPIRIT en haut à droite." data-alt-ar="ملصق سبتمبر من التقويم الثاني: ظل B-2 سبيريت تحت قمر أخضر وعبارة B-2 SPIRIT في الأعلى يميناً."
                loading="lazy" decoding="async">
           <button class="card__save" type="button" aria-pressed="false" data-i18n-aria="card.save">
-            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.5 3.5h11a1 1 0 0 1 1 1v16l-6.5-4.2L5.5 20.5v-16a1 1 0 0 1 1-1Z"/></svg>
+            <svg class="ic ic--xs" aria-hidden="true" focusable="false"><use href="#i-save"/></svg>
           </button>
         </div>
         <button class="card__open" type="button" aria-label="B-2 Spirit · September">
@@ -781,7 +795,7 @@
                data-alt-en="August poster, second calendar: a Chengdu J-10 climbing between karst cliffs, J-10 in black over pale Chinese characters." data-alt-fr="Affiche d&#x27;août, second calendrier : un Chengdu J-10 en montée entre des pitons karstiques, J-10 en noir sur idéogrammes pâles." data-alt-ar="ملصق أغسطس من التقويم الثاني: طائرة تشنغدو J-10 تصعد بين جبال كارستية وحروف J-10 سوداء فوق رموز صينية باهتة."
                loading="lazy" decoding="async">
           <button class="card__save" type="button" aria-pressed="false" data-i18n-aria="card.save">
-            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.5 3.5h11a1 1 0 0 1 1 1v16l-6.5-4.2L5.5 20.5v-16a1 1 0 0 1 1-1Z"/></svg>
+            <svg class="ic ic--xs" aria-hidden="true" focusable="false"><use href="#i-save"/></svg>
           </button>
         </div>
         <button class="card__open" type="button" aria-label="J-10 Vigorous Dragon · August">
@@ -797,7 +811,7 @@
                data-alt-en="May poster, second calendar: a blue-camouflaged Su-27 climbing through cloud, Your missiles are my dancing partners above it." data-alt-fr="Affiche de mai, second calendrier : un Su-27 camouflé en bleu montant dans les nuages, Your missiles are my dancing partners au-dessus." data-alt-ar="ملصق مايو من التقويم الثاني: سوخوي Su-27 بتمويه أزرق يصعد بين السحب وعبارة Your missiles are my dancing partners أعلاه."
                loading="lazy" decoding="async">
           <button class="card__save" type="button" aria-pressed="false" data-i18n-aria="card.save">
-            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.5 3.5h11a1 1 0 0 1 1 1v16l-6.5-4.2L5.5 20.5v-16a1 1 0 0 1 1-1Z"/></svg>
+            <svg class="ic ic--xs" aria-hidden="true" focusable="false"><use href="#i-save"/></svg>
           </button>
         </div>
         <button class="card__open" type="button" aria-label="Su-27 Flanker · May">
@@ -813,7 +827,7 @@
                data-alt-en="April poster, second calendar: a MiG-25 in afterburner below FAKE IT UNTIL YOU MAKE IT in red outline and a red star." data-alt-fr="Affiche d&#x27;avril, second calendrier : un MiG-25 en postcombustion sous FAKE IT UNTIL YOU MAKE IT en contour rouge et une étoile rouge." data-alt-ar="ملصق أبريل من التقويم الثاني: ميغ-25 بالحارق اللاحق تحت عبارة FAKE IT UNTIL YOU MAKE IT بإطار أحمر ونجمة حمراء."
                loading="lazy" decoding="async">
           <button class="card__save" type="button" aria-pressed="false" data-i18n-aria="card.save">
-            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.5 3.5h11a1 1 0 0 1 1 1v16l-6.5-4.2L5.5 20.5v-16a1 1 0 0 1 1-1Z"/></svg>
+            <svg class="ic ic--xs" aria-hidden="true" focusable="false"><use href="#i-save"/></svg>
           </button>
         </div>
         <button class="card__open" type="button" aria-label="MiG-25 Foxbat · April">
@@ -829,7 +843,7 @@
                data-alt-en="A-10 Thunderbolt II technical poster: the aircraft over a blue blueprint grid with specs, armament and detail panels." data-alt-fr="Affiche technique A-10 Thunderbolt II : l&#x27;avion sur une grille bleue avec specs, armement et panneaux de détail." data-alt-ar="ملصق تقني لطائرة A-10 ثندربولت II: الطائرة فوق شبكة زرقاء مع المواصفات والتسليح ولوحات التفاصيل."
                loading="lazy" decoding="async">
           <button class="card__save" type="button" aria-pressed="false" data-i18n-aria="card.save">
-            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.5 3.5h11a1 1 0 0 1 1 1v16l-6.5-4.2L5.5 20.5v-16a1 1 0 0 1 1-1Z"/></svg>
+            <svg class="ic ic--xs" aria-hidden="true" focusable="false"><use href="#i-save"/></svg>
           </button>
         </div>
         <button class="card__open" type="button" aria-label="A-10 Thunderbolt II">
@@ -845,7 +859,7 @@
 
     <a class="band" href="https://instagram.com/_ak4lm" target="_blank" rel="noopener" data-reveal>
       <span class="band__t" data-i18n="band.t">More pieces, posted as they are finished</span>
-      <span class="band__h">@_ak4lm <span aria-hidden="true">↗</span></span>
+      <span class="band__h">@_ak4lm<svg class="ic ic--sm" aria-hidden="true" focusable="false"><use href="#i-external"/></svg></span>
     </a>
   </section>
 
@@ -866,7 +880,7 @@
       <span class="pill"><span class="dot"></span><span data-i18n="contact.pill">Contact</span></span>
       <h2 class="contact__h2" data-i18n="contact.h2">Have a product that needs a campaign?</h2>
       <p class="contact__note" data-i18n="contact.note">Product ads, campaign visuals, carousels or interface work. Tell me what you are launching and when it has to land.</p>
-      <a class="contact__link" href="https://instagram.com/_ak4lm" target="_blank" rel="noopener">@_ak4lm<span class="contact__ar" aria-hidden="true">↗</span></a>
+      <a class="contact__link" href="https://instagram.com/_ak4lm" target="_blank" rel="noopener">@_ak4lm<svg class="ic contact__ic" aria-hidden="true" focusable="false"><use href="#i-external"/></svg></a>
     </div>
     <form class="form" id="form" novalidate data-reveal>
       <div class="field">
@@ -891,25 +905,25 @@
 
 <footer class="foot">
   <span class="micro">© 2026 Akram LM</span>
-  <span class="micro foot__mid" data-i18n="foot.set">Set in Inter Tight, Instrument Serif and Noto Sans Arabic</span>
-  <a class="micro foot__top" href="#top"><span data-i18n="foot.top">Back to top</span> ↑</a>
+  <span class="micro foot__mid" data-i18n="foot.set">Set in Bricolage Grotesque, Instrument Sans and Noto Sans Arabic</span>
+  <a class="micro foot__top" href="#top"><span data-i18n="foot.top">Back to top</span><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-arrow-up"/></svg></a>
 </footer>
 
 <div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Work preview">
   <div class="lightbox__bar">
     <span class="lightbox__count" id="lb-count">01 / 31</span>
-    <button class="lightbox__close" id="lb-close" type="button"><span data-i18n="lb.close">Close</span> ×</button>
+    <button class="lightbox__close" id="lb-close" type="button"><span data-i18n="lb.close">Close</span><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-close"/></svg></button>
   </div>
   <figure class="lightbox__fig">
     <img id="lb-img" src="" alt="">
     <figcaption class="lightbox__cap"><span id="lb-name"></span><span id="lb-tag"></span></figcaption>
   </figure>
   <div class="lightbox__nav">
-    <button id="lb-prev" type="button" data-i18n-aria="lb.prev">←</button>
-    <button id="lb-next" type="button" data-i18n-aria="lb.next">→</button>
+    <button id="lb-prev" type="button" data-i18n-aria="lb.prev"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-arrow-left"/></svg></button>
+    <button id="lb-next" type="button" data-i18n-aria="lb.next"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-arrow-right"/></svg></button>
   </div>
 </div>
 
-<script type="module" src="main.js?v=18"></script>
+<script type="module" src="main.js?v=19"></script>
 </body>
 </html>
