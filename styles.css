@@ -556,7 +556,22 @@ html.motion .strip__list.is-marquee:hover{animation-play-state:paused}
 }
 [dir="rtl"] html.motion .strip__list.is-marquee{animation-direction:reverse}
 @media(max-width:899px){
-  html.motion .strip__list.is-marquee{animation:none;flex-wrap:wrap;width:auto}
+  .strip{display:block}
+  .strip__label{display:block;margin-block-end:10px}
+  html.motion .strip__list.is-marquee,
+  .strip__list{
+    flex-wrap:nowrap;width:auto;overflow-x:auto;overflow-y:hidden;
+    padding-block-end:2px;padding-inline-end:26px;
+    scrollbar-width:none;-ms-overflow-style:none;-webkit-overflow-scrolling:touch;
+    -webkit-mask-image:linear-gradient(to right,#000 84%,rgba(0,0,0,0));
+    mask-image:linear-gradient(to right,#000 84%,rgba(0,0,0,0));
+  }
+  [dir="rtl"] .strip__list{
+    -webkit-mask-image:linear-gradient(to left,#000 84%,rgba(0,0,0,0));
+    mask-image:linear-gradient(to left,#000 84%,rgba(0,0,0,0));
+  }
+  html.motion .strip__list.is-marquee{animation:none}
+  .strip__list::-webkit-scrollbar{display:none;height:0}
 }
 
 .stat dd,.stats dd,.lightbox__count{font-variant-numeric:tabular-nums}
@@ -564,5 +579,5 @@ html.motion .strip__list.is-marquee:hover{animation-play-state:paused}
 @media(prefers-reduced-motion:reduce){
   html.motion .toolbar{position:static}
   .progress{display:none}
-  html.motion .strip__list.is-marquee{animation:none;flex-wrap:wrap;width:auto}
+  html.motion .strip__list.is-marquee{animation:none}
 }
